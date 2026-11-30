@@ -1,11 +1,12 @@
 /**
- * blurryreport.com Worker (Phase 3a). Runs only for /c/* and /stats* (see wrangler.jsonc
- * assets.run_worker_first); everything else is served straight from static assets.
+ * blurryreport.com Worker (Phase 3a). Runs only for /c/*, /stats*, and /letters*
+ * (see wrangler.jsonc assets.run_worker_first); everything else is served straight from static assets.
  *
  *  /c/<slug>[?s=yt|tt|fb|ig|x]  serve the generated case page, count one click (humans only)
  *  /c/<alias>                    302 to /c/<slug>, keeping ?s=  (counted once, on the case page)
  *  /c/                           case directory (not counted)
  *  /stats, /stats.json           click totals, HTTP Basic auth with secret STATS_PASSWORD
+ *  /letters, /letters/*          301 to https://letters.blurryreport.com/ (keeps path after /letters and the query string)
  *
  * Bindings: ASSETS (static assets), DB (D1, optional: without it pages still work, nothing is counted),
  * STATS_PASSWORD (secret).
@@ -127,9 +128,18 @@ async function handleStats(request, env, url) {
   return new Response(html, { headers: { ...priv, "content-type": "text/html; charset=utf-8" } });
 }
 
+function handleLetters(url) {
+  const dest = new URL("https://letters.blurryreport.com/");
+  const rest = url.pathname.slice("/letters".length);
+  dest.pathname = rest && rest !== "/" ? rest : "/";
+  dest.search = url.search;
+  return Response.redirect(dest.href, 301);
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.pathname === "/letters" || url.pathname.startsWith("/letters/")) return handleLetters(url);
     if (url.pathname === "/stats" || url.pathname === "/stats/" || url.pathname === "/stats.json") return handleStats(request, env, url);
     if (url.pathname === "/c" || url.pathname.startsWith("/c/")) return handleCase(request, env, ctx, url);
     return env.ASSETS.fetch(request);
