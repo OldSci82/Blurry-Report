@@ -1373,6 +1373,12 @@
    "type": "case",
    "location": "Limestone, ME",
    "published_at": "2026-11-30T08:44:00-05:00"
+  },
+  "defiance-werewolf-ohio-1972": {
+   "title": "The Werewolf of Defiance (1972)",
+   "type": "case",
+   "location": "Defiance, OH",
+   "published_at": "2026-11-30T09:43:00-05:00"
   }
  },
  "aliases": {
@@ -1599,6 +1605,7 @@
   "watson": "monroe-la-watson-brake",
   "waverly": "waverly-hills-sanatorium",
   "weches": "weches-tx-rocks-from-the-dark",
+  "werewolf": "defiance-werewolf-ohio-1972",
   "westland": "westland-mi-pill-uap",
   "whaley": "whaley-house-haunting",
   "wilsonville": "wilsonville-or-see-through-visitor",
