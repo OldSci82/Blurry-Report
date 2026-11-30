@@ -7,7 +7,7 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     // Only these paths run the Worker; every other request stays a free static-asset hit.
-    "run_worker_first": ["/c", "/c/*", "/stats", "/stats/*", "/stats.json", "/letters", "/letters/", "/letters/*"]
+    "run_worker_first": ["/c", "/c/*", "/stats", "/stats/*", "/stats.json", "/letters", "/letters/*"]
   },
   // Click counts for /c/<slug> (aggregates only, no IPs). Schema: migrations/0001_clicks.sql.
   "d1_databases": [
