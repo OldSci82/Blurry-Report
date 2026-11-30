@@ -1361,6 +1361,18 @@
    "type": "haunted",
    "location": "Princeton, WV",
    "published_at": "2026-11-27T18:33:54-05:00"
+  },
+  "val-johnson-stephen-1979": {
+   "title": "Deputy Val Johnson encounter (Aug 27, 1979)",
+   "type": "case",
+   "location": "Stephen, Minnesota",
+   "published_at": "2026-11-30T07:38:00-05:00"
+  },
+  "loring-afb-limestone-1975": {
+   "title": "Loring AFB intrusions (Oct 27-29, 1975)",
+   "type": "case",
+   "location": "Limestone, ME",
+   "published_at": "2026-11-30T08:44:00-05:00"
   }
  },
  "aliases": {
@@ -1468,6 +1480,7 @@
   "jal1628": "fairbanks-ak-jal1628",
   "jefferson": "jefferson-city-mo-the-last-ones-out",
   "jemison": "tuscaloosa-al-jemison-mansion",
+  "johnson-1979": "val-johnson-stephen-1979",
   "johnstown": "johnstown-pa-singer-hill-white-fur",
   "joplin": "joplin-mo-morphing-metallic",
   "joshua": "joshua-ward-house-salem",
@@ -1497,6 +1510,7 @@
   "lobo": "lobo-girl-devils-river-1845",
   "lobogirl": "lobo-girl-devils-river-1845",
   "loretto": "loretto-chapel-staircase",
+  "loring": "loring-afb-limestone-1975",
   "los-lunas": "los-lunas-decalogue-stone",
   "louisville": "louisville-ky-dark-disk-mud",
   "mantell": "godman-mantell",
