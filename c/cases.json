@@ -1386,6 +1386,12 @@
    "location": "Goldfield, Nevada",
    "published_at": "2026-11-30T18:36:16-05:00"
   },
+  "mercer-house-savannah-1981": {
+   "title": "Mercer House (Savannah, Georgia)",
+   "type": "haunted",
+   "location": "Savannah, Georgia",
+   "published_at": "2026-12-01T18:34:52-05:00"
+  },
   "manises-valencia-1979": {
    "title": "Manises UFO incident (Nov 11, 1979)",
    "type": "case",
@@ -1403,12 +1409,6 @@
    "type": "case",
    "location": "June 25, 1973, the Big Muddy River boat ramp",
    "published_at": "2026-12-01T09:45:00-05:00"
-  },
-  "mercer-house-savannah-1981": {
-   "title": "Mercer House (Savannah, Georgia)",
-   "type": "haunted",
-   "location": "Savannah, Georgia",
-   "published_at": "2026-12-01T18:15:00-05:00"
   }
  },
  "aliases": {
