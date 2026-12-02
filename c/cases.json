@@ -1392,6 +1392,12 @@
    "location": "Savannah, Georgia",
    "published_at": "2026-12-01T18:34:52-05:00"
   },
+  "danvers-state-hospital-ma-1878": {
+   "title": "Danvers State Hospital (1878 to 1992)",
+   "type": "haunted",
+   "location": "Danvers, Massachusetts",
+   "published_at": "2026-12-02T18:29:06-05:00"
+  },
   "manises-valencia-1979": {
    "title": "Manises UFO incident (Nov 11, 1979)",
    "type": "case",
@@ -1427,12 +1433,6 @@
    "type": "case",
    "location": "May 29, 1973, about 10:30 p.m., Norris Avenue",
    "published_at": "2026-12-02T09:45:00-05:00"
-  },
-  "danvers-state-hospital-ma-1878": {
-   "title": "Danvers State Hospital (1878 to 1992)",
-   "type": "haunted",
-   "location": "Danvers, Massachusetts",
-   "published_at": "2026-12-02T18:15:00-05:00"
   }
  },
  "aliases": {
