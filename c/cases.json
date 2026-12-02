@@ -1409,6 +1409,30 @@
    "type": "case",
    "location": "June 25, 1973, the Big Muddy River boat ramp",
    "published_at": "2026-12-01T09:45:00-05:00"
+  },
+  "la-joya-peru-1980": {
+   "title": "La Joya UFO intercept (Apr 11, 1980)",
+   "type": "case",
+   "location": "April 11, 1980, morning formation at Mariano Melgar Air Base",
+   "published_at": "2026-12-02T07:45:00-05:00"
+  },
+  "wanaque-reservoir-nj-1966": {
+   "title": "Wanaque Reservoir UFO sightings (Jan 11, 1966)",
+   "type": "case",
+   "location": "January 11, 1966, about 6:30 p.m",
+   "published_at": "2026-12-02T08:45:00-05:00"
+  },
+  "sykesville-monster-md-1973": {
+   "title": "The Sykesville Monster (May 29, 1973)",
+   "type": "case",
+   "location": "May 29, 1973, about 10:30 p.m., Norris Avenue",
+   "published_at": "2026-12-02T09:45:00-05:00"
+  },
+  "danvers-state-hospital-ma-1878": {
+   "title": "Danvers State Hospital (1878 to 1992)",
+   "type": "haunted",
+   "location": "Danvers, Massachusetts",
+   "published_at": "2026-12-02T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1465,6 +1489,7 @@
   "conjuring": "burrillville-ri-conjuring-house",
   "coronado": "coronado-ca-hotel-del-kate-morgan",
   "crescent-eureka": "eureka-springs-ar-crescent-hotel",
+  "danvers": "danvers-state-hospital-ma-1878",
   "delphos": "delphos-ks-dry-ring",
   "disneyland": "anaheim-ca-disneyland-1968-time-traveler",
   "dover": "dover-demon",
@@ -1533,6 +1558,8 @@
   "kingsport": "kingsport-tn-teardrop-ufo",
   "kirksville": "kirksville-mo-circling-lights",
   "kirtland": "kirtland-nm-it-fell-in-behind",
+  "la-joya": "la-joya-peru-1980",
+  "lajoya": "la-joya-peru-1980",
   "lake-crescent": "lake-crescent-bigfoot",
   "lake-galena": "lake-galena-dam-four-lights",
   "lake-lanier": "lake-lanier-ga-lady-of-the-lake",
@@ -1623,6 +1650,7 @@
   "stanley": "stanley-hotel-estes-park",
   "ste-genevieve": "ste-genevieve-lights",
   "sturgis": "sturgis-boulder-canyon",
+  "sykesville": "sykesville-monster-md-1973",
   "syracuse": "syracuse-ny-blackout-fireballs",
   "tarrytown": "tarrytown-music-hall-shadow",
   "tiffin": "tiffin-oh-pilots-silver-pill",
@@ -1636,6 +1664,7 @@
   "vassalboro": "vassalboro-mill-captain",
   "villisca": "villisca-axe-murder-house",
   "walesville": "walesville-1954",
+  "wanaque": "wanaque-reservoir-nj-1966",
   "washburn": "washburn-wi",
   "washita": "washita-river-bigfoot",
   "watson": "monroe-la-watson-brake",
