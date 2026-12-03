@@ -1416,6 +1416,12 @@
    "location": "Yale, British Columbia",
    "published_at": "2026-12-03T00:00:00-05:00"
   },
+  "farnsworth-house-gettysburg-pa-1863": {
+   "title": "Farnsworth House Inn (Gettysburg, July 1863)",
+   "type": "haunted",
+   "location": "Gettysburg, Pennsylvania",
+   "published_at": "2026-12-03T18:34:34-05:00"
+  },
   "manises-valencia-1979": {
    "title": "Manises UFO incident (Nov 11, 1979)",
    "type": "case",
@@ -1451,12 +1457,6 @@
    "type": "case",
    "location": "May 29, 1973, about 10:30 p.m., Norris Avenue",
    "published_at": "2026-12-02T09:45:00-05:00"
-  },
-  "farnsworth-house-gettysburg-pa-1863": {
-   "title": "Farnsworth House Inn (Gettysburg, July 1863)",
-   "type": "haunted",
-   "location": "Farnsworth House Inn, Gettysburg, Pennsylvania",
-   "published_at": "2026-12-03T18:15:00-05:00"
   }
  },
  "aliases": {
