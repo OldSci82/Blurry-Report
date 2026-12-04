@@ -1457,6 +1457,30 @@
    "type": "case",
    "location": "May 29, 1973, about 10:30 p.m., Norris Avenue",
    "published_at": "2026-12-02T09:45:00-05:00"
+  },
+  "bariloche-argentina-1995": {
+   "title": "Bariloche airliner encounter, Flight AR 674 (Jul 31, 1995)",
+   "type": "case",
+   "location": "Bariloche, Argentina",
+   "published_at": "2026-12-04T07:45:00-05:00"
+  },
+  "af3532-coulommiers-france-1994": {
+   "title": "Air France flight 3532 disc sighting (Jan 28, 1994)",
+   "type": "case",
+   "location": "Coulommiers, Seine-et-Marne, France",
+   "published_at": "2026-12-04T08:45:00-05:00"
+  },
+  "wolf-woman-mobile-al-1971": {
+   "title": "Mobile Wolf Woman (April 1971)",
+   "type": "case",
+   "location": "Mobile, Alabama: Davis Avenue and the Plateau neighborhood",
+   "published_at": "2026-12-04T09:45:00-05:00"
+  },
+  "fort-delaware-pea-patch-de-1863": {
+   "title": "Fort Delaware, Pea Patch Island (Civil War prison, 1862-1865)",
+   "type": "haunted",
+   "location": "Fort Delaware, Pea Patch Island, Delaware City, Delaware",
+   "published_at": "2026-12-04T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1472,6 +1496,7 @@
   "ashtabula": "ashtabula-pendleton",
   "bachelors": "bachelors-grove",
   "bar-harbor": "bar-harbor-ufo-lights",
+  "bariloche": "bariloche-argentina-1995",
   "barr": "manitou-springs-barr-trail-bigfoot",
   "bass-river": "bass-river-nj-route-542-bigfoot",
   "beaufort": "beaufort-nc-hammock-house",
@@ -1519,6 +1544,7 @@
   "disneyland": "anaheim-ca-disneyland-1968-time-traveler",
   "dover": "dover-demon",
   "dublin": "dublin-pa-craft-tavern-boy",
+  "duboc": "af3532-coulommiers-france-1994",
   "durupinar": "durupinar-formation",
   "eastern-state": "eastern-state-penitentiary",
   "edmore": "edmore-mi-michigan-relics",
@@ -1537,9 +1563,11 @@
   "fletchertown": "fletchertown-road-goatman",
   "florence": "florence-sc-airport-saucer",
   "forks": "forks-wa-bigfoot",
+  "fort-delaware": "fort-delaware-pea-patch-de-1863",
   "fort-monmouth": "fort-monmouth-nj-too-fast-to-track",
   "fort-washakie": "fort-washakie-wy-ghost-soldier",
   "fouke": "fouke-monster",
+  "france": "af3532-coulommiers-france-1994",
   "franklin-cleveland": "franklin-castle",
   "freeport": "freeport-me-candy-shop-attic",
   "fresno": "fresno-nightcrawler",
@@ -1615,6 +1643,7 @@
   "mercer": "mercer-house-savannah-1981",
   "mercerhouse": "mercer-house-savannah-1981",
   "minnesota": "minnesota-iceman",
+  "mobile": "wolf-woman-mobile-al-1971",
   "monroe-mothman": "monroe-county-mothman",
   "montgomery": "montgomery-al-chiles-whitted",
   "moses": "russell-ma-moses-scout-reservation",
@@ -1637,6 +1666,7 @@
   "pantex": "pantex-plant-ufo-amarillo",
   "patterson": "patterson-gimlin-bluff-creek",
   "payette": "lost-valley-payette",
+  "peapatch": "fort-delaware-pea-patch-de-1863",
   "pennhurst": "pennhurst-haunt",
   "pepie": "pepie-lake-pepin-bounty",
   "phoenix-arizona": "phoenix-lights",
@@ -1703,6 +1733,7 @@
   "whaley": "whaley-house-haunting",
   "wilsonville": "wilsonville-or-see-through-visitor",
   "winchester": "winchester-mystery-house",
+  "wolfwoman": "wolf-woman-mobile-al-1971",
   "wrightsville": "wrightsville-beach-nc-orbs",
   "wurtsmith": "oscoda-mi-wurtsmith-tanker-chase",
   "zamora": "socorro-zamora"
