@@ -1422,18 +1422,6 @@
    "location": "Gettysburg, Pennsylvania",
    "published_at": "2026-12-03T18:34:34-05:00"
   },
-  "manises-valencia-1979": {
-   "title": "Manises UFO incident (Nov 11, 1979)",
-   "type": "case",
-   "location": "November 11, 1979, about 11 p.m",
-   "published_at": "2026-12-01T07:45:00-05:00"
-  },
-  "edwards-afb-1965": {
-   "title": "Edwards AFB UFO alert (Oct 7, 1965)",
-   "type": "case",
-   "location": "October 7, 1965, Mojave Desert",
-   "published_at": "2026-12-01T08:45:00-05:00"
-  },
   "big-muddy-monster-murphysboro-1973": {
    "title": "Big Muddy Monster (June 25, 1973)",
    "type": "case",
@@ -1548,7 +1536,6 @@
   "durupinar": "durupinar-formation",
   "eastern-state": "eastern-state-penitentiary",
   "edmore": "edmore-mi-michigan-relics",
-  "edwards": "edwards-afb-1965",
   "ellsworth-1953": "rapid-city-sd-ellsworth-1953",
   "ellsworth-newell": "newell-sd-ellsworth-mario-woods",
   "elmwood": "elmwood-wi",
@@ -1636,7 +1623,6 @@
   "loring": "loring-afb-limestone-1975",
   "los-lunas": "los-lunas-decalogue-stone",
   "louisville": "louisville-ky-dark-disk-mud",
-  "manises": "manises-valencia-1979",
   "mantell": "godman-mantell",
   "marfa": "marfa-lights",
   "mcminnville": "mcminnville-or-two-frames",
