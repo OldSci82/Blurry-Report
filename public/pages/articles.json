@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "articles": [
+    {
+      "id": "2026-12-04",
+      "title": "We Have an Object on Our Right",
+      "date": "2026-12-04",
+      "display_date": "Dec 4, 2026",
+      "week": "Nov 30 to Dec 4, 2026",
+      "teaser": "This week the strongest files came from people who were already on the clock. An airline captain over a darkened Argentine city radioed that something was flying in formation with his jet, and then the runway lights died. Another captain diverted a plane full of passengers to Valencia. Brazil's air minister stood next to his pilots and said they had no explanation for the 21 objects five jets had just chased.",
+      "cover": "../images/articles/2026-12-04.jpg",
+      "cover_alt": "A still from this week's Bariloche, Argentina package: the dark cockpit of a Boeing 727 on approach, two pilots in silhouette, a snowy mountain range and a dark lake beyond the windshield, and just off the right, a small object showing a green light, an orange light, and another green light.",
+      "article_url": "https://x.com/TheBlurryReport/status/2129022756477939846",
+      "share_url": "https://x.com/TheBlurryReport/status/2129022860614385859"
+    },
     {
       "id": "2026-11-27",
       "title": "There's a Whole Fleet of Them",
