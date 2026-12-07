@@ -1434,24 +1434,6 @@
    "location": "Fort Delaware, Pea Patch Island, Delaware City, Delaware",
    "published_at": "2026-12-04T18:33:31-05:00"
   },
-  "la-joya-peru-1980": {
-   "title": "La Joya UFO intercept (Apr 11, 1980)",
-   "type": "case",
-   "location": "April 11, 1980, morning formation at Mariano Melgar Air Base",
-   "published_at": "2026-12-02T07:45:00-05:00"
-  },
-  "wanaque-reservoir-nj-1966": {
-   "title": "Wanaque Reservoir UFO sightings (Jan 11, 1966)",
-   "type": "case",
-   "location": "January 11, 1966, about 6:30 p.m",
-   "published_at": "2026-12-02T08:45:00-05:00"
-  },
-  "sykesville-monster-md-1973": {
-   "title": "The Sykesville Monster (May 29, 1973)",
-   "type": "case",
-   "location": "May 29, 1973, about 10:30 p.m., Norris Avenue",
-   "published_at": "2026-12-02T09:45:00-05:00"
-  },
   "bariloche-argentina-1995": {
    "title": "Bariloche airliner encounter, Flight AR 674 (Jul 31, 1995)",
    "type": "case",
@@ -1463,6 +1445,30 @@
    "type": "case",
    "location": "Coulommiers, Seine-et-Marne, France",
    "published_at": "2026-12-04T08:45:00-05:00"
+  },
+  "oak-ridge-tn-1950": {
+   "title": "Oak Ridge K-25 silver disc and radar intercept (Oct 16, 1950)",
+   "type": "case",
+   "location": "Oak Ridge, Tennessee",
+   "published_at": "2026-12-07T07:45:00-05:00"
+  },
+  "uss-gyatt-puerto-rico-1964": {
+   "title": "USS Gyatt radar and Navy F-8 chase (Nov 19, 1964)",
+   "type": "case",
+   "location": "Northwest of Puerto Rico, in the Atlantic",
+   "published_at": "2026-12-07T08:45:00-05:00"
+  },
+  "sharlie-mccall-id": {
+   "title": "Sharlie (Slimy Slim), Payette Lake, McCall, Idaho",
+   "type": "case",
+   "location": "McCall, Idaho, at the upper end of Payette Lake",
+   "published_at": "2026-12-07T09:45:00-05:00"
+  },
+  "pittock-mansion-portland-or": {
+   "title": "Pittock Mansion, Portland, Oregon (1914; city museum since 1965)",
+   "type": "haunted",
+   "location": "Pittock Mansion, Portland, Oregon",
+   "published_at": "2026-12-07T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1565,6 +1571,7 @@
   "gresham": "gresham-black-triangle",
   "guadalupe": "our-lady-of-guadalupe",
   "gulfport": "gulfport-ms-rb47-circled-bomber",
+  "gyatt": "uss-gyatt-puerto-rico-1964",
   "hampton-savannah": "savannah-ga-hampton-lillibridge-house",
   "haywood": "haywood-county-lights",
   "hillyard": "spokane-hillyard-masonic-temple",
@@ -1592,8 +1599,6 @@
   "kingsport": "kingsport-tn-teardrop-ufo",
   "kirksville": "kirksville-mo-circling-lights",
   "kirtland": "kirtland-nm-it-fell-in-behind",
-  "la-joya": "la-joya-peru-1980",
-  "lajoya": "la-joya-peru-1980",
   "lake-crescent": "lake-crescent-bigfoot",
   "lake-galena": "lake-galena-dam-four-lights",
   "lake-lanier": "lake-lanier-ga-lady-of-the-lake",
@@ -1635,6 +1640,7 @@
   "newburgh": "newburgh-ny-haunted-brewery",
   "newcomerstown": "newcomerstown-oh-window-face",
   "north-liberty": "north-liberty-ia-capsule-rainbow",
+  "oakridge": "oak-ridge-tn-1950",
   "occoquan": "occoquan-ghost-tad",
   "octagon": "franklin-ky-octagon-hall",
   "ohare": "ohare-airport-ufo",
@@ -1649,10 +1655,11 @@
   "pepie": "pepie-lake-pepin-bounty",
   "phoenix-arizona": "phoenix-lights",
   "piney": "piney-woods-tx-figure-deer",
+  "pittock": "pittock-mansion-portland-or",
   "point-lookout": "point-lookout-lighthouse-md",
   "point-pleasant": "point-pleasant-mothman",
   "pontefract": "pontefract-black-monk",
-  "portland": "portland-or-nina-shanghai-tunnels",
+  "portland-oregon": "portland-or-nina-shanghai-tunnels",
   "pram": "ancient-ram-inn-pram",
   "prim": "prim-arkansas",
   "pursue": "pursue-07-black-triangle",
@@ -1662,6 +1669,7 @@
   "reformatory": "ohio-state-reformatory-mansfield-oh",
   "rendlesham": "rendlesham-forest",
   "reno": "reno-nv-silver-wing",
+  "ridge": "oak-ridge-tn-1950",
   "rock-springs": "rock-springs-wy-jim-bridger",
   "rockville": "rockville-state-sanatorium",
   "roswell": "roswell-incident",
@@ -1671,6 +1679,7 @@
   "sedona": "edge-of-the-world-sedona",
   "settle": "settle-north-yorkshire",
   "seymour": "seymour-ct-hell-house",
+  "sharlie": "sharlie-mccall-id",
   "shawnee": "lake-shawnee-amusement-park",
   "sister-lakes": "sister-lakes-monster",
   "skinwalker": "uintah-skinwalker-ranch",
@@ -1686,7 +1695,6 @@
   "stanley": "stanley-hotel-estes-park",
   "ste-genevieve": "ste-genevieve-lights",
   "sturgis": "sturgis-boulder-canyon",
-  "sykesville": "sykesville-monster-md-1973",
   "syracuse": "syracuse-ny-blackout-fireballs",
   "tarrytown": "tarrytown-music-hall-shadow",
   "tiffin": "tiffin-oh-pilots-silver-pill",
@@ -1700,7 +1708,6 @@
   "vassalboro": "vassalboro-mill-captain",
   "villisca": "villisca-axe-murder-house",
   "walesville": "walesville-1954",
-  "wanaque": "wanaque-reservoir-nj-1966",
   "washburn": "washburn-wi",
   "washita": "washita-river-bigfoot",
   "watson": "monroe-la-watson-brake",
