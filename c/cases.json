@@ -1434,6 +1434,12 @@
    "location": "Fort Delaware, Pea Patch Island, Delaware City, Delaware",
    "published_at": "2026-12-04T18:33:31-05:00"
   },
+  "pittock-mansion-portland-or": {
+   "title": "Pittock Mansion, Portland, Oregon (1914; city museum since 1965)",
+   "type": "haunted",
+   "location": "Pittock Mansion, Portland, Oregon",
+   "published_at": "2026-12-07T18:32:11-05:00"
+  },
   "oak-ridge-tn-1950": {
    "title": "Oak Ridge K-25 silver disc and radar intercept (Oct 16, 1950)",
    "type": "case",
@@ -1451,12 +1457,6 @@
    "type": "case",
    "location": "McCall, Idaho, at the upper end of Payette Lake",
    "published_at": "2026-12-07T09:45:00-05:00"
-  },
-  "pittock-mansion-portland-or": {
-   "title": "Pittock Mansion, Portland, Oregon (1914; city museum since 1965)",
-   "type": "haunted",
-   "location": "Pittock Mansion, Portland, Oregon",
-   "published_at": "2026-12-07T18:15:00-05:00"
   }
  },
  "aliases": {
