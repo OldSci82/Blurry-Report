@@ -1457,6 +1457,30 @@
    "type": "case",
    "location": "McCall, Idaho, at the upper end of Payette Lake",
    "published_at": "2026-12-07T09:45:00-05:00"
+  },
+  "torres-manston-kent-1957": {
+   "title": "Milton Torres RAF Manston radar intercept (May 20, 1957)",
+   "type": "case",
+   "location": "RAF Manston, Kent, England",
+   "published_at": "2026-12-08T07:45:00-05:00"
+  },
+  "boac-seven-islands-quebec-1954": {
+   "title": "BOAC Stratocruiser sighting near Seven Islands, Quebec (June 29, 1954)",
+   "type": "case",
+   "location": "Near Seven Islands (Sept-Îles), Quebec, Canada",
+   "published_at": "2026-12-08T08:45:00-05:00"
+  },
+  "memphre-newport-vt": {
+   "title": "Memphre, Lake Memphremagog, Newport, Vermont",
+   "type": "case",
+   "location": "Newport, Vermont, on Lake Memphremagog",
+   "published_at": "2026-12-08T09:45:00-05:00"
+  },
+  "menger-hotel-san-antonio-tx": {
+   "title": "Menger Hotel, San Antonio, Texas (1859)",
+   "type": "haunted",
+   "location": "Menger Hotel, Alamo Plaza, San Antonio, Texas",
+   "published_at": "2026-12-08T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1478,6 +1502,7 @@
   "benewah": "st-maries-id-benewah-knocks",
   "bird-cage": "tombstone-az-bird-cage-theatre",
   "bladenboro": "bladenboro-beast",
+  "boac": "boac-seven-islands-quebec-1954",
   "bobby": "wilder-ky-bobby-mackeys-haunted",
   "borden": "fall-river-borden",
   "boxford": "boxford-ma-crawling-figure",
@@ -1608,6 +1633,8 @@
   "mantell": "godman-mantell",
   "marfa": "marfa-lights",
   "mcminnville": "mcminnville-or-two-frames",
+  "memphre": "memphre-newport-vt",
+  "menger": "menger-hotel-san-antonio-tx",
   "mercer": "mercer-house-savannah-1981",
   "mercerhouse": "mercer-house-savannah-1981",
   "minnesota": "minnesota-iceman",
@@ -1685,6 +1712,7 @@
   "tiffin": "tiffin-oh-pilots-silver-pill",
   "titusville": "titusville-fl-merritt-island-bigfoot",
   "tombstone": "tombstone-az-bird-cage-theatre",
+  "torres": "torres-manston-kent-1957",
   "travis": "travis-walton",
   "troy": "troy-oh-cornfield-bigfoot",
   "tuttle": "tuttle-ok-canadian-river-bigfoot",
