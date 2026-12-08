@@ -1440,6 +1440,12 @@
    "location": "Pittock Mansion, Portland, Oregon",
    "published_at": "2026-12-07T18:32:11-05:00"
   },
+  "menger-hotel-san-antonio-tx": {
+   "title": "Menger Hotel, San Antonio, Texas (1859)",
+   "type": "haunted",
+   "location": "Menger Hotel, Alamo Plaza, San Antonio, Texas",
+   "published_at": "2026-12-08T18:29:57-05:00"
+  },
   "oak-ridge-tn-1950": {
    "title": "Oak Ridge K-25 silver disc and radar intercept (Oct 16, 1950)",
    "type": "case",
@@ -1475,12 +1481,6 @@
    "type": "case",
    "location": "Newport, Vermont, on Lake Memphremagog",
    "published_at": "2026-12-08T09:45:00-05:00"
-  },
-  "menger-hotel-san-antonio-tx": {
-   "title": "Menger Hotel, San Antonio, Texas (1859)",
-   "type": "haunted",
-   "location": "Menger Hotel, Alamo Plaza, San Antonio, Texas",
-   "published_at": "2026-12-08T18:15:00-05:00"
   }
  },
  "aliases": {
