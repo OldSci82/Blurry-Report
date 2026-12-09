@@ -1446,6 +1446,12 @@
    "location": "Menger Hotel, Alamo Plaza, San Antonio, Texas",
    "published_at": "2026-12-08T18:29:57-05:00"
   },
+  "sultans-palace-new-orleans-la": {
+   "title": "Sultan's Palace (Gardette-LePrete House), New Orleans, Louisiana (1836)",
+   "type": "haunted",
+   "location": "716 Dauphine Street, French Quarter, New Orleans, Louisiana",
+   "published_at": "2026-12-09T18:45:53-05:00"
+  },
   "oak-ridge-tn-1950": {
    "title": "Oak Ridge K-25 silver disc and radar intercept (Oct 16, 1950)",
    "type": "case",
@@ -1499,12 +1505,6 @@
    "type": "case",
    "location": "Silver Lake, Perry, Wyoming County, New York",
    "published_at": "2026-12-09T09:45:00-05:00"
-  },
-  "sultans-palace-new-orleans-la": {
-   "title": "Sultan's Palace (Gardette-LePrete House), New Orleans, Louisiana (1836)",
-   "type": "haunted",
-   "location": "716 Dauphine Street, French Quarter, New Orleans, Louisiana",
-   "published_at": "2026-12-09T18:15:00-05:00"
   }
  },
  "aliases": {
