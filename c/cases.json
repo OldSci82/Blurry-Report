@@ -1452,6 +1452,12 @@
    "location": "716 Dauphine Street, French Quarter, New Orleans, Louisiana",
    "published_at": "2026-12-09T18:45:53-05:00"
   },
+  "hotel-monte-vista-flagstaff-az-1927": {
+   "title": "Hotel Monte Vista, Flagstaff, Arizona (1927)",
+   "type": "haunted",
+   "location": "Flagstaff, Arizona",
+   "published_at": "2026-12-10T18:33:34-05:00"
+  },
   "torres-manston-kent-1957": {
    "title": "Milton Torres RAF Manston radar intercept (May 20, 1957)",
    "type": "case",
@@ -1505,12 +1511,6 @@
    "type": "case",
    "location": "The Vergas Trails, Otter Tail County, Minnesota",
    "published_at": "2026-12-10T09:45:00-05:00"
-  },
-  "hotel-monte-vista-flagstaff-az-1927": {
-   "title": "Hotel Monte Vista, Flagstaff, Arizona (1927)",
-   "type": "haunted",
-   "location": "Flagstaff, Arizona",
-   "published_at": "2026-12-10T18:15:00-05:00"
   }
  },
  "aliases": {
