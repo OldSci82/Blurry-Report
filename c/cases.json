@@ -1452,12 +1452,6 @@
    "location": "716 Dauphine Street, French Quarter, New Orleans, Louisiana",
    "published_at": "2026-12-09T18:45:53-05:00"
   },
-  "uss-gyatt-puerto-rico-1964": {
-   "title": "USS Gyatt radar and Navy F-8 chase (Nov 19, 1964)",
-   "type": "case",
-   "location": "Northwest of Puerto Rico, in the Atlantic",
-   "published_at": "2026-12-07T08:45:00-05:00"
-  },
   "sharlie-mccall-id": {
    "title": "Sharlie (Slimy Slim), Payette Lake, McCall, Idaho",
    "type": "case",
@@ -1627,7 +1621,6 @@
   "gresham": "gresham-black-triangle",
   "guadalupe": "our-lady-of-guadalupe",
   "gulfport": "gulfport-ms-rb47-circled-bomber",
-  "gyatt": "uss-gyatt-puerto-rico-1964",
   "hampton-savannah": "savannah-ga-hampton-lillibridge-house",
   "haywood": "haywood-county-lights",
   "hillyard": "spokane-hillyard-masonic-temple",
