@@ -1452,12 +1452,6 @@
    "location": "716 Dauphine Street, French Quarter, New Orleans, Louisiana",
    "published_at": "2026-12-09T18:45:53-05:00"
   },
-  "oak-ridge-tn-1950": {
-   "title": "Oak Ridge K-25 silver disc and radar intercept (Oct 16, 1950)",
-   "type": "case",
-   "location": "Oak Ridge, Tennessee",
-   "published_at": "2026-12-07T07:45:00-05:00"
-  },
   "uss-gyatt-puerto-rico-1964": {
    "title": "USS Gyatt radar and Navy F-8 chase (Nov 19, 1964)",
    "type": "case",
@@ -1505,6 +1499,30 @@
    "type": "case",
    "location": "Silver Lake, Perry, Wyoming County, New York",
    "published_at": "2026-12-09T09:45:00-05:00"
+  },
+  "alderney-channel-islands-2007": {
+   "title": "Alderney airliner UFO sighting, Capt. Ray Bowyer (Apr 23, 2007)",
+   "type": "case",
+   "location": "Off Alderney, Channel Islands",
+   "published_at": "2026-12-10T07:45:00-05:00"
+  },
+  "canary-islands-atrevida-1976": {
+   "title": "Canary Islands mass UFO sighting, corvette Atrevida (June 22, 1976)",
+   "type": "case",
+   "location": "Canary Islands, Spain",
+   "published_at": "2026-12-10T08:45:00-05:00"
+  },
+  "vergas-hairy-man-minnesota-1966": {
+   "title": "Vergas Hairy Man, Vergas, Minnesota (1966)",
+   "type": "case",
+   "location": "The Vergas Trails, Otter Tail County, Minnesota",
+   "published_at": "2026-12-10T09:45:00-05:00"
+  },
+  "hotel-monte-vista-flagstaff-az-1927": {
+   "title": "Hotel Monte Vista, Flagstaff, Arizona (1927)",
+   "type": "haunted",
+   "location": "Flagstaff, Arizona",
+   "published_at": "2026-12-10T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1512,12 +1530,14 @@
   "aguadilla": "aguadilla-pr-uap-2013",
   "alameda": "alameda-ca-the-hornets-crew",
   "alcatraz": "san-francisco-ca-alcatraz-cell-14d",
+  "alderney": "alderney-channel-islands-2007",
   "altamaha": "altamaha-ha",
   "amityville": "amityville-horror",
   "anchorage": "anchorage-ak-jellyfish-jber",
   "anoka": "anoka-mn-police-sphere",
   "arbor": "wisconsin-dells-wi-rocky-arbor-dogman",
   "ashtabula": "ashtabula-pendleton",
+  "atrevida": "canary-islands-atrevida-1976",
   "bachelors": "bachelors-grove",
   "bar-harbor": "bar-harbor-ufo-lights",
   "barr": "manitou-springs-barr-trail-bigfoot",
@@ -1540,6 +1560,7 @@
   "busco": "beast-of-busco",
   "cameron": "cameron-parish-wood-ape",
   "campeche": "campeche-mexico-2004",
+  "canary": "canary-islands-atrevida-1976",
   "cardiff": "cardiff-giant",
   "caribou": "caribou-county-id",
   "carson": "wind-river-carson",
@@ -1662,9 +1683,11 @@
   "menger": "menger-hotel-san-antonio-tx",
   "mercer": "mercer-house-savannah-1981",
   "mercerhouse": "mercer-house-savannah-1981",
-  "minnesota": "minnesota-iceman",
+  "minnesota-winona": "minnesota-iceman",
   "mobile": "wolf-woman-mobile-al-1971",
   "monroe-mothman": "monroe-county-mothman",
+  "monte": "hotel-monte-vista-flagstaff-az-1927",
+  "montevista": "hotel-monte-vista-flagstaff-az-1927",
   "montgomery": "montgomery-al-chiles-whitted",
   "moses": "russell-ma-moses-scout-reservation",
   "mothman": "point-pleasant-mothman",
@@ -1677,7 +1700,6 @@
   "newburgh": "newburgh-ny-haunted-brewery",
   "newcomerstown": "newcomerstown-oh-window-face",
   "north-liberty": "north-liberty-ia-capsule-rainbow",
-  "oakridge": "oak-ridge-tn-1950",
   "occoquan": "occoquan-ghost-tad",
   "octagon": "franklin-ky-octagon-hall",
   "ohare": "ohare-airport-ufo",
@@ -1708,7 +1730,6 @@
   "reformatory": "ohio-state-reformatory-mansfield-oh",
   "rendlesham": "rendlesham-forest",
   "reno": "reno-nv-silver-wing",
-  "ridge": "oak-ridge-tn-1950",
   "rock-springs": "rock-springs-wy-jim-bridger",
   "rockville": "rockville-state-sanatorium",
   "roswell": "roswell-incident",
@@ -1749,6 +1770,7 @@
   "us95": "us95-nv-gray-figures",
   "valentich": "valentich-bass-strait-1978",
   "vassalboro": "vassalboro-mill-captain",
+  "vergas": "vergas-hairy-man-minnesota-1966",
   "villisca": "villisca-axe-murder-house",
   "walesville": "walesville-1954",
   "washburn": "washburn-wi",

@@ -1,4 +1,6 @@
 {
+ "alderney": "alderney-channel-islands-2007",
+ "atrevida": "canary-islands-atrevida-1976",
  "bariloche": "bariloche-argentina-1995",
  "bigmuddy": "big-muddy-monster-murphysboro-1973",
  "boac": "boac-seven-islands-quebec-1954",
@@ -18,6 +20,7 @@
  "memphre": "memphre-newport-vt",
  "menger": "menger-hotel-san-antonio-tx",
  "mercerhouse": "mercer-house-savannah-1981",
+ "montevista": "hotel-monte-vista-flagstaff-az-1927",
  "oakridge": "oak-ridge-tn-1950",
  "peapatch": "fort-delaware-pea-patch-de-1863",
  "pittock": "pittock-mansion-portland-or",
@@ -28,6 +31,7 @@
  "sultan": "sultans-palace-new-orleans-la",
  "sykesville": "sykesville-monster-md-1973",
  "torres": "torres-manston-kent-1957",
+ "vergas": "vergas-hairy-man-minnesota-1966",
  "walesville": "walesville-1954",
  "wanaque": "wanaque-reservoir-nj-1966",
  "wolfwoman": "wolf-woman-mobile-al-1971"
