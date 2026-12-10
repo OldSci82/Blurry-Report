@@ -1452,12 +1452,6 @@
    "location": "716 Dauphine Street, French Quarter, New Orleans, Louisiana",
    "published_at": "2026-12-09T18:45:53-05:00"
   },
-  "sharlie-mccall-id": {
-   "title": "Sharlie (Slimy Slim), Payette Lake, McCall, Idaho",
-   "type": "case",
-   "location": "McCall, Idaho, at the upper end of Payette Lake",
-   "published_at": "2026-12-07T09:45:00-05:00"
-  },
   "torres-manston-kent-1957": {
    "title": "Milton Torres RAF Manston radar intercept (May 20, 1957)",
    "type": "case",
@@ -1733,7 +1727,6 @@
   "serpent": "silver-lake-serpent-perry-ny-1855",
   "settle": "settle-north-yorkshire",
   "seymour": "seymour-ct-hell-house",
-  "sharlie": "sharlie-mccall-id",
   "shawnee": "lake-shawnee-amusement-park",
   "silverlake": "silver-lake-serpent-perry-ny-1855",
   "sister-lakes": "sister-lakes-monster",
