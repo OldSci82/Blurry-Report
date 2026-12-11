@@ -1458,12 +1458,6 @@
    "location": "Flagstaff, Arizona",
    "published_at": "2026-12-10T18:33:34-05:00"
   },
-  "memphre-newport-vt": {
-   "title": "Memphre, Lake Memphremagog, Newport, Vermont",
-   "type": "case",
-   "location": "Newport, Vermont, on Lake Memphremagog",
-   "published_at": "2026-12-08T09:45:00-05:00"
-  },
   "redmond-oregon-1959": {
    "title": "Redmond, Oregon FAA radar-visual UFO (Sept 24, 1959)",
    "type": "case",
@@ -1678,7 +1672,6 @@
   "mantell": "godman-mantell",
   "marfa": "marfa-lights",
   "mcminnville": "mcminnville-or-two-frames",
-  "memphre": "memphre-newport-vt",
   "menger": "menger-hotel-san-antonio-tx",
   "mercer": "mercer-house-savannah-1981",
   "mercerhouse": "mercer-house-savannah-1981",
