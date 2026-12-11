@@ -1511,6 +1511,30 @@
    "type": "case",
    "location": "The Vergas Trails, Otter Tail County, Minnesota",
    "published_at": "2026-12-10T09:45:00-05:00"
+  },
+  "chicago-midway-radar-1952": {
+   "title": "Chicago Midway Airport radar UFO targets, CAA controllers (Sept 2, 1952)",
+   "type": "case",
+   "location": "Midway Airport, Chicago, Illinois",
+   "published_at": "2026-12-11T07:45:00-05:00"
+  },
+  "presque-isle-houlton-maine-1953": {
+   "title": "Presque Isle AFB F-94B chase of a gray oval UFO, Maine (Jan 29, 1953)",
+   "type": "case",
+   "location": "Near Houlton, Maine, by Presque Isle Air Force Base",
+   "published_at": "2026-12-11T08:45:00-05:00"
+  },
+  "woodbooger-norton-virginia-1892": {
+   "title": "The Woodbooger, Norton, Virginia (1892 newspaper, 2014 sanctuary)",
+   "type": "case",
+   "location": "Flag Rock Recreation Area, Norton, Wise County, Virginia",
+   "published_at": "2026-12-11T09:45:00-05:00"
+  },
+  "old-talbott-tavern-bardstown-ky-1779": {
+   "title": "Old Talbott Tavern, Bardstown, Kentucky (1779)",
+   "type": "haunted",
+   "location": "Bardstown, Kentucky",
+   "published_at": "2026-12-11T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1563,6 +1587,7 @@
   "chessie": "chessie-kent-island",
   "chester-cheshire": "chester-castle",
   "chester-new-york": "chester-ny-triangle-ufo",
+  "chicago": "chicago-midway-radar-1952",
   "chili": "chili-ny-orbs-follow-truck",
   "chupacabra": "canovanas-chupacabra",
   "cody": "cedar-mountain-cody",
@@ -1670,6 +1695,7 @@
   "menger": "menger-hotel-san-antonio-tx",
   "mercer": "mercer-house-savannah-1981",
   "mercerhouse": "mercer-house-savannah-1981",
+  "midway": "chicago-midway-radar-1952",
   "minnesota-winona": "minnesota-iceman",
   "mobile": "wolf-woman-mobile-al-1971",
   "monroe-mothman": "monroe-county-mothman",
@@ -1690,6 +1716,7 @@
   "occoquan": "occoquan-ghost-tad",
   "octagon": "franklin-ky-octagon-hall",
   "ohare": "ohare-airport-ufo",
+  "old-talbott": "old-talbott-tavern-bardstown-ky-1779",
   "onondaga": "onondaga-pond-figure",
   "osceola": "osceola-wi-radar-f51",
   "palace": "sultans-palace-new-orleans-la",
@@ -1708,6 +1735,7 @@
   "pontefract": "pontefract-black-monk",
   "portland-oregon": "portland-or-nina-shanghai-tunnels",
   "pram": "ancient-ram-inn-pram",
+  "presque": "presque-isle-houlton-maine-1953",
   "prim": "prim-arkansas",
   "pursue": "pursue-07-black-triangle",
   "red-bluff": "red-bluff-ca-chp-red-light",
@@ -1745,6 +1773,7 @@
   "sturgis": "sturgis-boulder-canyon",
   "sultan": "sultans-palace-new-orleans-la",
   "syracuse": "syracuse-ny-blackout-fireballs",
+  "talbott": "old-talbott-tavern-bardstown-ky-1779",
   "tarrytown": "tarrytown-music-hall-shadow",
   "tiffin": "tiffin-oh-pilots-silver-pill",
   "titusville": "titusville-fl-merritt-island-bigfoot",
@@ -1770,6 +1799,7 @@
   "wilsonville": "wilsonville-or-see-through-visitor",
   "winchester": "winchester-mystery-house",
   "wolfwoman": "wolf-woman-mobile-al-1971",
+  "woodbooger": "woodbooger-norton-virginia-1892",
   "wrightsville": "wrightsville-beach-nc-orbs",
   "wurtsmith": "oscoda-mi-wurtsmith-tanker-chase",
   "zamora": "socorro-zamora"
