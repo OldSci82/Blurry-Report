@@ -1458,18 +1458,6 @@
    "location": "Flagstaff, Arizona",
    "published_at": "2026-12-10T18:33:34-05:00"
   },
-  "torres-manston-kent-1957": {
-   "title": "Milton Torres RAF Manston radar intercept (May 20, 1957)",
-   "type": "case",
-   "location": "RAF Manston, Kent, England",
-   "published_at": "2026-12-08T07:45:00-05:00"
-  },
-  "boac-seven-islands-quebec-1954": {
-   "title": "BOAC Stratocruiser sighting near Seven Islands, Quebec (June 29, 1954)",
-   "type": "case",
-   "location": "Near Seven Islands (Sept-Îles), Quebec, Canada",
-   "published_at": "2026-12-08T08:45:00-05:00"
-  },
   "memphre-newport-vt": {
    "title": "Memphre, Lake Memphremagog, Newport, Vermont",
    "type": "case",
@@ -1558,7 +1546,6 @@
   "benewah": "st-maries-id-benewah-knocks",
   "bird-cage": "tombstone-az-bird-cage-theatre",
   "bladenboro": "bladenboro-beast",
-  "boac": "boac-seven-islands-quebec-1954",
   "bobby": "wilder-ky-bobby-mackeys-haunted",
   "borden": "fall-river-borden",
   "boxford": "boxford-ma-crawling-figure",
@@ -1778,7 +1765,6 @@
   "tiffin": "tiffin-oh-pilots-silver-pill",
   "titusville": "titusville-fl-merritt-island-bigfoot",
   "tombstone": "tombstone-az-bird-cage-theatre",
-  "torres": "torres-manston-kent-1957",
   "travis": "travis-walton",
   "troy": "troy-oh-cornfield-bigfoot",
   "tuttle": "tuttle-ok-canadian-river-bigfoot",
