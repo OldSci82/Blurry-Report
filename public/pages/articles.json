@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "articles": [
+    {
+      "id": "2026-12-11",
+      "title": "Not Even a Cloud",
+      "date": "2026-12-11",
+      "display_date": "Dec 11, 2026",
+      "week": "Dec 7 to 11, 2026",
+      "teaser": "This week the strongest files came from scopes, cockpits and night patrols. Radar controllers at Chicago's Midway Airport watched dozens of targets all night while two Air Force jets flew straight through them and saw nothing. A guard at a nuclear plant watched a silver disc hang over the K-25 building. A Navy pilot lit his afterburner off Puerto Rico and watched a dark delta climb away from him. A U.S.",
+      "cover": "../images/articles/2026-12-11.jpg",
+      "cover_alt": "A still from this week's Chicago Midway package: a radar controller seen from behind, in headphones, facing a round green scope crowded with dozens of small blips in a dark room.",
+      "article_url": "https://x.com/TheBlurryReport/status/2131541650694361593",
+      "share_url": "https://x.com/TheBlurryReport/status/2131541921747116187"
+    },
     {
       "id": "2026-12-04",
       "title": "We Have an Object on Our Right",
