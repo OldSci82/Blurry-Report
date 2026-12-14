@@ -1464,18 +1464,6 @@
    "location": "Bardstown, Kentucky",
    "published_at": "2026-12-11T18:28:36-05:00"
   },
-  "chicago-midway-radar-1952": {
-   "title": "Chicago Midway Airport radar UFO targets, CAA controllers (Sept 2, 1952)",
-   "type": "case",
-   "location": "Midway Airport, Chicago, Illinois",
-   "published_at": "2026-12-11T07:45:00-05:00"
-  },
-  "presque-isle-houlton-maine-1953": {
-   "title": "Presque Isle AFB F-94B chase of a gray oval UFO, Maine (Jan 29, 1953)",
-   "type": "case",
-   "location": "Near Houlton, Maine, by Presque Isle Air Force Base",
-   "published_at": "2026-12-11T08:45:00-05:00"
-  },
   "woodbooger-norton-virginia-1892": {
    "title": "The Woodbooger, Norton, Virginia (1892 newspaper, 2014 sanctuary)",
    "type": "case",
@@ -1553,7 +1541,6 @@
   "chessie": "chessie-kent-island",
   "chester-cheshire": "chester-castle",
   "chester-new-york": "chester-ny-triangle-ufo",
-  "chicago": "chicago-midway-radar-1952",
   "chili": "chili-ny-orbs-follow-truck",
   "chupacabra": "canovanas-chupacabra",
   "cody": "cedar-mountain-cody",
@@ -1660,7 +1647,6 @@
   "menger": "menger-hotel-san-antonio-tx",
   "mercer": "mercer-house-savannah-1981",
   "mercerhouse": "mercer-house-savannah-1981",
-  "midway": "chicago-midway-radar-1952",
   "minnesota": "minnesota-iceman",
   "mobile": "wolf-woman-mobile-al-1971",
   "monroe-mothman": "monroe-county-mothman",
@@ -1701,7 +1687,6 @@
   "pontefract": "pontefract-black-monk",
   "portland-oregon": "portland-or-nina-shanghai-tunnels",
   "pram": "ancient-ram-inn-pram",
-  "presque": "presque-isle-houlton-maine-1953",
   "prim": "prim-arkansas",
   "pursue": "pursue-07-black-triangle",
   "python": "peninsula-python-peninsula-ohio-1944",
