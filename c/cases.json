@@ -1464,42 +1464,6 @@
    "location": "Bardstown, Kentucky",
    "published_at": "2026-12-11T18:28:36-05:00"
   },
-  "redmond-oregon-1959": {
-   "title": "Redmond, Oregon FAA radar-visual UFO (Sept 24, 1959)",
-   "type": "case",
-   "location": "Redmond, Oregon",
-   "published_at": "2026-12-09T07:45:00-05:00"
-  },
-  "damon-brazoria-texas-1965": {
-   "title": "Damon, Texas deputies UFO encounter (Sept 3, 1965)",
-   "type": "case",
-   "location": "Highway 36 near Damon, Brazoria County, Texas",
-   "published_at": "2026-12-09T08:45:00-05:00"
-  },
-  "silver-lake-serpent-perry-ny-1855": {
-   "title": "Silver Lake Sea Serpent, Perry, New York (1855)",
-   "type": "case",
-   "location": "Silver Lake, Perry, Wyoming County, New York",
-   "published_at": "2026-12-09T09:45:00-05:00"
-  },
-  "alderney-channel-islands-2007": {
-   "title": "Alderney airliner UFO sighting, Capt. Ray Bowyer (Apr 23, 2007)",
-   "type": "case",
-   "location": "Off Alderney, Channel Islands",
-   "published_at": "2026-12-10T07:45:00-05:00"
-  },
-  "canary-islands-atrevida-1976": {
-   "title": "Canary Islands mass UFO sighting, corvette Atrevida (June 22, 1976)",
-   "type": "case",
-   "location": "Canary Islands, Spain",
-   "published_at": "2026-12-10T08:45:00-05:00"
-  },
-  "vergas-hairy-man-minnesota-1966": {
-   "title": "Vergas Hairy Man, Vergas, Minnesota (1966)",
-   "type": "case",
-   "location": "The Vergas Trails, Otter Tail County, Minnesota",
-   "published_at": "2026-12-10T09:45:00-05:00"
-  },
   "chicago-midway-radar-1952": {
    "title": "Chicago Midway Airport radar UFO targets, CAA controllers (Sept 2, 1952)",
    "type": "case",
@@ -1517,6 +1481,30 @@
    "type": "case",
    "location": "Flag Rock Recreation Area, Norton, Wise County, Virginia",
    "published_at": "2026-12-11T09:45:00-05:00"
+  },
+  "colares-brazil-operation-prato-1977": {
+   "title": "Colares UFO flap and Brazilian Air Force Operation Prato (Oct to Dec 1977)",
+   "type": "case",
+   "location": "Colares Island, Pará, Brazil, at the mouth of the Amazon",
+   "published_at": "2026-12-14T07:45:00-05:00"
+  },
+  "senator-russell-train-azerbaijan-1955": {
+   "title": "Senator Richard Russell train sighting, Soviet Azerbaijan (Oct 4, 1955)",
+   "type": "case",
+   "location": "Azerbaijan, Ussr",
+   "published_at": "2026-12-14T08:45:00-05:00"
+  },
+  "peninsula-python-peninsula-ohio-1944": {
+   "title": "The Peninsula Python, Peninsula, Ohio (summer 1944)",
+   "type": "case",
+   "location": "Peninsula, Ohio",
+   "published_at": "2026-12-14T09:45:00-05:00"
+  },
+  "sturdivant-hall-selma-alabama-1856": {
+   "title": "Sturdivant Hall, Selma, Alabama (1856)",
+   "type": "haunted",
+   "location": "Sturdivant Hall, 713 Mabry Street, Selma, Alabama",
+   "published_at": "2026-12-14T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1524,14 +1512,12 @@
   "aguadilla": "aguadilla-pr-uap-2013",
   "alameda": "alameda-ca-the-hornets-crew",
   "alcatraz": "san-francisco-ca-alcatraz-cell-14d",
-  "alderney": "alderney-channel-islands-2007",
   "altamaha": "altamaha-ha",
   "amityville": "amityville-horror",
   "anchorage": "anchorage-ak-jellyfish-jber",
   "anoka": "anoka-mn-police-sphere",
   "arbor": "wisconsin-dells-wi-rocky-arbor-dogman",
   "ashtabula": "ashtabula-pendleton",
-  "atrevida": "canary-islands-atrevida-1976",
   "bachelors": "bachelors-grove",
   "bar-harbor": "bar-harbor-ufo-lights",
   "barr": "manitou-springs-barr-trail-bigfoot",
@@ -1553,7 +1539,6 @@
   "busco": "beast-of-busco",
   "cameron": "cameron-parish-wood-ape",
   "campeche": "campeche-mexico-2004",
-  "canary": "canary-islands-atrevida-1976",
   "cardiff": "cardiff-giant",
   "caribou": "caribou-county-id",
   "carson": "wind-river-carson",
@@ -1573,10 +1558,10 @@
   "chupacabra": "canovanas-chupacabra",
   "cody": "cedar-mountain-cody",
   "coeur": "coeur-dalene-rectangle",
+  "colares": "colares-brazil-operation-prato-1977",
   "conjuring": "burrillville-ri-conjuring-house",
   "coronado": "coronado-ca-hotel-del-kate-morgan",
   "crescent-eureka": "eureka-springs-ar-crescent-hotel",
-  "damon": "damon-brazoria-texas-1965",
   "danvers": "danvers-state-hospital-ma-1878",
   "delphos": "delphos-ks-dry-ring",
   "disneyland": "anaheim-ca-disneyland-1968-time-traveler",
@@ -1676,7 +1661,7 @@
   "mercer": "mercer-house-savannah-1981",
   "mercerhouse": "mercer-house-savannah-1981",
   "midway": "chicago-midway-radar-1952",
-  "minnesota-winona": "minnesota-iceman",
+  "minnesota": "minnesota-iceman",
   "mobile": "wolf-woman-mobile-al-1971",
   "monroe-mothman": "monroe-county-mothman",
   "monte": "hotel-monte-vista-flagstaff-az-1927",
@@ -1705,6 +1690,7 @@
   "patterson": "patterson-gimlin-bluff-creek",
   "payette": "lost-valley-payette",
   "peapatch": "fort-delaware-pea-patch-de-1863",
+  "peninsula": "peninsula-python-peninsula-ohio-1944",
   "pennhurst": "pennhurst-haunt",
   "pepie": "pepie-lake-pepin-bounty",
   "phoenix-arizona": "phoenix-lights",
@@ -1718,9 +1704,9 @@
   "presque": "presque-isle-houlton-maine-1953",
   "prim": "prim-arkansas",
   "pursue": "pursue-07-black-triangle",
+  "python": "peninsula-python-peninsula-ohio-1944",
   "red-bluff": "red-bluff-ca-chp-red-light",
   "red-lion": "red-lion-inn-poltergeist",
-  "redmond": "redmond-oregon-1959",
   "reef": "reef-station-troy21",
   "reformatory": "ohio-state-reformatory-mansfield-oh",
   "rendlesham": "rendlesham-forest",
@@ -1728,15 +1714,15 @@
   "rock-springs": "rock-springs-wy-jim-bridger",
   "rockville": "rockville-state-sanatorium",
   "roswell": "roswell-incident",
+  "russell": "senator-russell-train-azerbaijan-1955",
   "sallie": "atchison-ks-sallie-house",
   "san-diego": "san-diego-ca-silver-sphere-airport",
   "seaside": "seaside-or-lights",
   "sedona": "edge-of-the-world-sedona",
-  "serpent": "silver-lake-serpent-perry-ny-1855",
+  "senator": "senator-russell-train-azerbaijan-1955",
   "settle": "settle-north-yorkshire",
   "seymour": "seymour-ct-hell-house",
   "shawnee": "lake-shawnee-amusement-park",
-  "silverlake": "silver-lake-serpent-perry-ny-1855",
   "sister-lakes": "sister-lakes-monster",
   "skinwalker": "uintah-skinwalker-ranch",
   "skookumchuck": "skookumchuck-reservoir-bigfoot",
@@ -1750,6 +1736,7 @@
   "st-paul": "st-paul-mn-mounds-theatre",
   "stanley": "stanley-hotel-estes-park",
   "ste-genevieve": "ste-genevieve-lights",
+  "sturdivant": "sturdivant-hall-selma-alabama-1856",
   "sturgis": "sturgis-boulder-canyon",
   "sultan": "sultans-palace-new-orleans-la",
   "syracuse": "syracuse-ny-blackout-fireballs",
@@ -1764,7 +1751,6 @@
   "us95": "us95-nv-gray-figures",
   "valentich": "valentich-bass-strait-1978",
   "vassalboro": "vassalboro-mill-captain",
-  "vergas": "vergas-hairy-man-minnesota-1966",
   "villisca": "villisca-axe-murder-house",
   "walesville": "walesville-1954",
   "washburn": "washburn-wi",
