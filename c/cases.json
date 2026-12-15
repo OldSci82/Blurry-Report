@@ -1493,6 +1493,30 @@
    "type": "case",
    "location": "Peninsula, Ohio",
    "published_at": "2026-12-14T09:45:00-05:00"
+  },
+  "topcliffe-raf-meteor-disc-1952": {
+   "title": "RAF Topcliffe silver disc behind a Meteor jet (Sept 19, 1952)",
+   "type": "case",
+   "location": "RAF Topcliffe, North Yorkshire, England",
+   "published_at": "2026-12-15T07:45:00-05:00"
+  },
+  "uss-omaha-sphere-san-diego-2019": {
+   "title": "USS Omaha sphere that splashed into the sea off San Diego (July 15, 2019)",
+   "type": "case",
+   "location": "San Diego, California",
+   "published_at": "2026-12-15T08:45:00-05:00"
+  },
+  "whitehall-bigfoot-abair-road-1976": {
+   "title": "The Whitehall Bigfoot, Abair Road, Whitehall, New York (Aug 1976)",
+   "type": "case",
+   "location": "Whitehall, New York",
+   "published_at": "2026-12-15T09:45:00-05:00"
+  },
+  "kings-tavern-natchez-mississippi-1789": {
+   "title": "King's Tavern, Natchez, Mississippi (1789)",
+   "type": "haunted",
+   "location": "King's Tavern, 613 Jefferson Street, Natchez, Mississippi",
+   "published_at": "2026-12-15T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1641,6 +1665,7 @@
   "loring": "loring-afb-limestone-1975",
   "los-lunas": "los-lunas-decalogue-stone",
   "louisville": "louisville-ky-dark-disk-mud",
+  "madeline": "kings-tavern-natchez-mississippi-1789",
   "mantell": "godman-mantell",
   "marfa": "marfa-lights",
   "mcminnville": "mcminnville-or-two-frames",
@@ -1659,6 +1684,7 @@
   "mount-mitchell": "mount-mitchell-nc-help-us",
   "myrtles": "myrtles-plantation",
   "nash": "norfolk-va-nash-fortenberry",
+  "natchez": "kings-tavern-natchez-mississippi-1789",
   "new-albany": "new-albany-in-sugar-shoppe-frederick",
   "new-jersey": "new-jersey-ufo-sightings",
   "newburgh": "newburgh-ny-haunted-brewery",
@@ -1668,6 +1694,7 @@
   "octagon": "franklin-ky-octagon-hall",
   "ohare": "ohare-airport-ufo",
   "old-talbott": "old-talbott-tavern-bardstown-ky-1779",
+  "omaha": "uss-omaha-sphere-san-diego-2019",
   "onondaga": "onondaga-pond-figure",
   "osceola": "osceola-wi-radar-f51",
   "palace": "sultans-palace-new-orleans-la",
@@ -1701,7 +1728,6 @@
   "roswell": "roswell-incident",
   "russell": "senator-russell-train-azerbaijan-1955",
   "sallie": "atchison-ks-sallie-house",
-  "san-diego": "san-diego-ca-silver-sphere-airport",
   "seaside": "seaside-or-lights",
   "sedona": "edge-of-the-world-sedona",
   "senator": "senator-russell-train-azerbaijan-1955",
@@ -1730,6 +1756,7 @@
   "tiffin": "tiffin-oh-pilots-silver-pill",
   "titusville": "titusville-fl-merritt-island-bigfoot",
   "tombstone": "tombstone-az-bird-cage-theatre",
+  "topcliffe": "topcliffe-raf-meteor-disc-1952",
   "travis": "travis-walton",
   "troy": "troy-oh-cornfield-bigfoot",
   "tuttle": "tuttle-ok-canadian-river-bigfoot",
@@ -1746,6 +1773,7 @@
   "werewolf": "defiance-werewolf-ohio-1972",
   "westland": "westland-mi-pill-uap",
   "whaley": "whaley-house-haunting",
+  "whitehall": "whitehall-bigfoot-abair-road-1976",
   "wilsonville": "wilsonville-or-see-through-visitor",
   "winchester": "winchester-mystery-house",
   "wolfwoman": "wolf-woman-mobile-al-1971",
