@@ -1476,6 +1476,12 @@
    "location": "Sturdivant Hall, 713 Mabry Street, Selma, Alabama",
    "published_at": "2026-12-14T18:25:30-05:00"
   },
+  "kings-tavern-natchez-mississippi-1789": {
+   "title": "King's Tavern, Natchez, Mississippi (1789)",
+   "type": "haunted",
+   "location": "King's Tavern, 613 Jefferson Street, Natchez, Mississippi",
+   "published_at": "2026-12-15T18:34:21-05:00"
+  },
   "colares-brazil-operation-prato-1977": {
    "title": "Colares UFO flap and Brazilian Air Force Operation Prato (Oct to Dec 1977)",
    "type": "case",
@@ -1511,12 +1517,6 @@
    "type": "case",
    "location": "Whitehall, New York",
    "published_at": "2026-12-15T09:45:00-05:00"
-  },
-  "kings-tavern-natchez-mississippi-1789": {
-   "title": "King's Tavern, Natchez, Mississippi (1789)",
-   "type": "haunted",
-   "location": "King's Tavern, 613 Jefferson Street, Natchez, Mississippi",
-   "published_at": "2026-12-15T18:15:00-05:00"
   }
  },
  "aliases": {
