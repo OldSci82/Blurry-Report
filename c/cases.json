@@ -1500,6 +1500,12 @@
    "location": "Casar, North Carolina",
    "published_at": "2026-12-16T00:00:00-05:00"
   },
+  "st-louis-cemetery-no-1-new-orleans-1789": {
+   "title": "St. Louis Cemetery No. 1 and Marie Laveau's tomb, New Orleans (1789)",
+   "type": "haunted",
+   "location": "New Orleans, Louisiana",
+   "published_at": "2026-12-16T18:36:00-05:00"
+  },
   "colares-brazil-operation-prato-1977": {
    "title": "Colares UFO flap and Brazilian Air Force Operation Prato (Oct to Dec 1977)",
    "type": "case",
@@ -1535,12 +1541,6 @@
    "type": "case",
    "location": "Whitehall, New York",
    "published_at": "2026-12-15T09:45:00-05:00"
-  },
-  "st-louis-cemetery-no-1-new-orleans-1789": {
-   "title": "St. Louis Cemetery No. 1 and Marie Laveau's tomb, New Orleans (1789)",
-   "type": "haunted",
-   "location": "New Orleans, Louisiana",
-   "published_at": "2026-12-16T18:15:00-05:00"
   }
  },
  "aliases": {
