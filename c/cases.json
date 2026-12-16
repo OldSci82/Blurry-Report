@@ -1517,6 +1517,30 @@
    "type": "case",
    "location": "Whitehall, New York",
    "published_at": "2026-12-15T09:45:00-05:00"
+  },
+  "tinker-oklahoma-ufo-flap-1965": {
+   "title": "Oklahoma UFO flap: Highway Patrol and Tinker AFB radar (Aug 1-2, 1965)",
+   "type": "case",
+   "location": "Shawnee, Edmond and Tinker Air Force Base, Oklahoma",
+   "published_at": "2026-12-16T07:45:00-05:00"
+  },
+  "ba94-kerry-ireland-pilots-2018": {
+   "title": "British Airways BA94 and the lights off County Kerry, Ireland (Nov 9, 2018)",
+   "type": "case",
+   "location": "County Kerry, Ireland",
+   "published_at": "2026-12-16T08:45:00-05:00"
+  },
+  "knobby-casar-north-carolina-1979": {
+   "title": "Knobby, the Carpenter's Knob creature of Casar, North Carolina (Dec 1978 to Jan 1979)",
+   "type": "case",
+   "location": "Casar, North Carolina",
+   "published_at": "2026-12-16T09:45:00-05:00"
+  },
+  "st-louis-cemetery-no-1-new-orleans-1789": {
+   "title": "St. Louis Cemetery No. 1 and Marie Laveau's tomb, New Orleans (1789)",
+   "type": "haunted",
+   "location": "New Orleans, Louisiana",
+   "published_at": "2026-12-16T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1530,6 +1554,7 @@
   "anoka": "anoka-mn-police-sphere",
   "arbor": "wisconsin-dells-wi-rocky-arbor-dogman",
   "ashtabula": "ashtabula-pendleton",
+  "ba94": "ba94-kerry-ireland-pilots-2018",
   "bachelors": "bachelors-grove",
   "bar-harbor": "bar-harbor-ufo-lights",
   "barr": "manitou-springs-barr-trail-bigfoot",
@@ -1554,6 +1579,7 @@
   "cardiff": "cardiff-giant",
   "caribou": "caribou-county-id",
   "carson": "wind-river-carson",
+  "casar": "knobby-casar-north-carolina-1979",
   "cash": "huffman-cash-landrum",
   "cedar-bluff": "cedar-bluff-va-lights",
   "celo": "celo-nc-orange-lights",
@@ -1640,10 +1666,12 @@
   "keene": "keene-nd-black-triangle",
   "kehoe": "kehoe-house-savannah",
   "kelly": "agoura-ca-kelly-johnson",
+  "kerry": "ba94-kerry-ireland-pilots-2018",
   "killian": "killian-williamsport-pa",
   "kingsport": "kingsport-tn-teardrop-ufo",
   "kirksville": "kirksville-mo-circling-lights",
   "kirtland": "kirtland-nm-it-fell-in-behind",
+  "knobby": "knobby-casar-north-carolina-1979",
   "lake-crescent": "lake-crescent-bigfoot",
   "lake-galena": "lake-galena-dam-four-lights",
   "lake-lanier": "lake-lanier-ga-lady-of-the-lake",
@@ -1655,6 +1683,7 @@
   "langley": "langley-afb-hampton-va-2023",
   "larimer": "larimer-pa-bigfoot",
   "las-vegas": "las-vegas-nv-911",
+  "laveau": "st-louis-cemetery-no-1-new-orleans-1789",
   "lawndale": "lawndale-giant-birds",
   "leary": "leary-ga-jimmy-carter-ufo",
   "lemp": "lemp-mansion",
@@ -1693,6 +1722,7 @@
   "occoquan": "occoquan-ghost-tad",
   "octagon": "franklin-ky-octagon-hall",
   "ohare": "ohare-airport-ufo",
+  "oklahoma": "tinker-oklahoma-ufo-flap-1965",
   "old-talbott": "old-talbott-tavern-bardstown-ky-1779",
   "omaha": "uss-omaha-sphere-san-diego-2019",
   "onondaga": "onondaga-pond-figure",
@@ -1744,6 +1774,7 @@
   "st-anthony": "st-anthony-id-dunes-orbs",
   "st-augustine": "st-augustine-lighthouse",
   "st-ignatius": "colfax-st-ignatius-hospital",
+  "st-louis": "st-louis-cemetery-no-1-new-orleans-1789",
   "st-paul": "st-paul-mn-mounds-theatre",
   "stanley": "stanley-hotel-estes-park",
   "ste-genevieve": "ste-genevieve-lights",
@@ -1754,6 +1785,7 @@
   "talbott": "old-talbott-tavern-bardstown-ky-1779",
   "tarrytown": "tarrytown-music-hall-shadow",
   "tiffin": "tiffin-oh-pilots-silver-pill",
+  "tinker": "tinker-oklahoma-ufo-flap-1965",
   "titusville": "titusville-fl-merritt-island-bigfoot",
   "tombstone": "tombstone-az-bird-cage-theatre",
   "topcliffe": "topcliffe-raf-meteor-disc-1952",
