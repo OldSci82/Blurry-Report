@@ -1512,11 +1512,11 @@
    "location": "Orly Airport and the sky over Paris, France",
    "published_at": "2026-12-17T00:00:00-05:00"
   },
-  "peninsula-python-peninsula-ohio-1944": {
-   "title": "The Peninsula Python, Peninsula, Ohio (summer 1944)",
+  "american-airlines-2292-new-mexico-2021": {
+   "title": "American Airlines Flight 2292 cylinder sighting over New Mexico (Feb 21, 2021)",
    "type": "case",
-   "location": "Peninsula, Ohio",
-   "published_at": "2026-12-14T09:45:00-05:00"
+   "location": "Clayton, New Mexico",
+   "published_at": "2026-12-17T00:00:00-05:00"
   },
   "topcliffe-raf-meteor-disc-1952": {
    "title": "RAF Topcliffe silver disc behind a Meteor jet (Sept 19, 1952)",
@@ -1535,12 +1535,6 @@
    "type": "case",
    "location": "Whitehall, New York",
    "published_at": "2026-12-15T09:45:00-05:00"
-  },
-  "american-airlines-2292-new-mexico-2021": {
-   "title": "American Airlines Flight 2292 cylinder sighting over New Mexico (Feb 21, 2021)",
-   "type": "case",
-   "location": "Clayton, New Mexico",
-   "published_at": "2026-12-17T08:45:00-05:00"
   },
   "walgren-lake-monster-hay-springs-1923": {
    "title": "Walgren Lake Monster, Hay Springs, Nebraska (1921 to 1923)",
@@ -1749,7 +1743,6 @@
   "patterson": "patterson-gimlin-bluff-creek",
   "payette": "lost-valley-payette",
   "peapatch": "fort-delaware-pea-patch-de-1863",
-  "peninsula": "peninsula-python-peninsula-ohio-1944",
   "pennhurst": "pennhurst-haunt",
   "pepie": "pepie-lake-pepin-bounty",
   "phoenix-arizona": "phoenix-lights",
@@ -1762,7 +1755,6 @@
   "pram": "ancient-ram-inn-pram",
   "prim": "prim-arkansas",
   "pursue": "pursue-07-black-triangle",
-  "python": "peninsula-python-peninsula-ohio-1944",
   "red-bluff": "red-bluff-ca-chp-red-light",
   "red-lion": "red-lion-inn-poltergeist",
   "reef": "reef-station-troy21",
