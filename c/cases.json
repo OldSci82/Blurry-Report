@@ -1541,14 +1541,40 @@
    "type": "case",
    "location": "Whitehall, New York",
    "published_at": "2026-12-15T09:45:00-05:00"
+  },
+  "orly-airport-radar-ufo-1956": {
+   "title": "Orly Airport radar UFO and the Air France DC-3 (Feb 17-18, 1956)",
+   "type": "case",
+   "location": "Orly Airport and the sky over Paris, France",
+   "published_at": "2026-12-17T07:45:00-05:00"
+  },
+  "american-airlines-2292-new-mexico-2021": {
+   "title": "American Airlines Flight 2292 cylinder sighting over New Mexico (Feb 21, 2021)",
+   "type": "case",
+   "location": "Clayton, New Mexico",
+   "published_at": "2026-12-17T08:45:00-05:00"
+  },
+  "walgren-lake-monster-hay-springs-1923": {
+   "title": "Walgren Lake Monster, Hay Springs, Nebraska (1921 to 1923)",
+   "type": "case",
+   "location": "Hay Springs, Nebraska",
+   "published_at": "2026-12-17T09:45:00-05:00"
+  },
+  "carnton-franklin-tennessee-1864": {
+   "title": "Carnton field hospital ghosts, Franklin, Tennessee (Nov 30, 1864)",
+   "type": "haunted",
+   "location": "Carnton, 1345 Eastern Flank Circle, Franklin, Tennessee",
+   "published_at": "2026-12-17T18:15:00-05:00"
   }
  },
  "aliases": {
+  "aa2292": "american-airlines-2292-new-mexico-2021",
   "adams": "adams-house",
   "aguadilla": "aguadilla-pr-uap-2013",
   "alameda": "alameda-ca-the-hornets-crew",
   "alcatraz": "san-francisco-ca-alcatraz-cell-14d",
   "altamaha": "altamaha-ha",
+  "american": "american-airlines-2292-new-mexico-2021",
   "amityville": "amityville-horror",
   "anchorage": "anchorage-ak-jellyfish-jber",
   "anoka": "anoka-mn-police-sphere",
@@ -1578,6 +1604,7 @@
   "campeche": "campeche-mexico-2004",
   "cardiff": "cardiff-giant",
   "caribou": "caribou-county-id",
+  "carnton": "carnton-franklin-tennessee-1864",
   "carson": "wind-river-carson",
   "casar": "knobby-casar-north-carolina-1979",
   "cash": "huffman-cash-landrum",
@@ -1644,6 +1671,7 @@
   "guadalupe": "our-lady-of-guadalupe",
   "gulfport": "gulfport-ms-rb47-circled-bomber",
   "hampton-savannah": "savannah-ga-hampton-lillibridge-house",
+  "haysprings": "walgren-lake-monster-hay-springs-1923",
   "haywood": "haywood-county-lights",
   "hillyard": "spokane-hillyard-masonic-temple",
   "hoh-river": "hoh-river-wa-bigfoot",
@@ -1726,6 +1754,7 @@
   "old-talbott": "old-talbott-tavern-bardstown-ky-1779",
   "omaha": "uss-omaha-sphere-san-diego-2019",
   "onondaga": "onondaga-pond-figure",
+  "orly": "orly-airport-radar-ufo-1956",
   "osceola": "osceola-wi-radar-f51",
   "palace": "sultans-palace-new-orleans-la",
   "palatka": "palatka-fl-antique-store-funeral-home",
@@ -1797,6 +1826,7 @@
   "vassalboro": "vassalboro-mill-captain",
   "villisca": "villisca-axe-murder-house",
   "walesville": "walesville-1954",
+  "walgren": "walgren-lake-monster-hay-springs-1923",
   "washburn": "washburn-wi",
   "washita": "washita-river-bigfoot",
   "watson": "monroe-la-watson-brake",
