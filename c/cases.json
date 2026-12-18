@@ -1547,6 +1547,30 @@
    "type": "case",
    "location": "Whitehall, New York",
    "published_at": "2026-12-15T09:45:00-05:00"
+  },
+  "bethune-gander-1951": {
+   "title": "Graham Bethune Navy R5D UFO encounter (Feb 10, 1951)",
+   "type": "case",
+   "location": "Over the North Atlantic, off Gander, Newfoundland, Canada",
+   "published_at": "2026-12-18T07:45:00-05:00"
+  },
+  "carson-sink-nevada-1952": {
+   "title": "Carson Sink USAF B-25 UFO encounter (Jul 24, 1952)",
+   "type": "case",
+   "location": "Carson Sink, Churchill County, Nevada",
+   "published_at": "2026-12-18T08:45:00-05:00"
+  },
+  "winsted-wildman-1895": {
+   "title": "The Winsted Wildman sightings (Aug 1895)",
+   "type": "case",
+   "location": "Winsted, Connecticut",
+   "published_at": "2026-12-18T09:45:00-05:00"
+  },
+  "jerome-grand-hotel-arizona": {
+   "title": "Jerome Grand Hotel, former United Verde Hospital (Jerome, AZ)",
+   "type": "haunted",
+   "location": "Jerome, Yavapai County, Arizona",
+   "published_at": "2026-12-18T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1569,6 +1593,7 @@
   "bass-river": "bass-river-nj-route-542-bigfoot",
   "beaufort": "beaufort-nc-hammock-house",
   "benewah": "st-maries-id-benewah-knocks",
+  "bethune": "bethune-gander-1951",
   "bird-cage": "tombstone-az-bird-cage-theatre",
   "bladenboro": "bladenboro-beast",
   "bobby": "wilder-ky-bobby-mackeys-haunted",
@@ -1587,7 +1612,8 @@
   "cardiff": "cardiff-giant",
   "caribou": "caribou-county-id",
   "carnton": "carnton-franklin-tennessee-1864",
-  "carson": "wind-river-carson",
+  "carson": "carson-sink-nevada-1952",
+  "carson-1952": "carson-sink-nevada-1952",
   "casar": "knobby-casar-north-carolina-1979",
   "cash": "huffman-cash-landrum",
   "cedar-bluff": "cedar-bluff-va-lights",
@@ -1638,6 +1664,7 @@
   "fresno": "fresno-nightcrawler",
   "gallows": "boise-id-the-gallows-room",
   "galveston": "galveston-tx-the-bride-in-room-501",
+  "gander": "bethune-gander-1951",
   "garrettsville": "garrettsville-ohio-flap",
   "gary": "gary-tx-nawac-creek-bed",
   "gevaudan": "beast-of-gevaudan",
@@ -1666,6 +1693,7 @@
   "jal1628": "fairbanks-ak-jal1628",
   "jefferson": "jefferson-city-mo-the-last-ones-out",
   "jemison": "tuscaloosa-al-jemison-mansion",
+  "jerome": "jerome-grand-hotel-arizona",
   "johnson-1979": "val-johnson-stephen-1979",
   "johnstown": "johnstown-pa-singer-hill-white-fur",
   "joplin": "joplin-mo-morphing-metallic",
@@ -1815,6 +1843,7 @@
   "whitehall": "whitehall-bigfoot-abair-road-1976",
   "wilsonville": "wilsonville-or-see-through-visitor",
   "winchester": "winchester-mystery-house",
+  "winsted": "winsted-wildman-1895",
   "wolfwoman": "wolf-woman-mobile-al-1971",
   "woodbooger": "woodbooger-norton-virginia-1892",
   "wrightsville": "wrightsville-beach-nc-orbs",

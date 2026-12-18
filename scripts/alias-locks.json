@@ -7,6 +7,7 @@
  "boac": "boac-seven-islands-quebec-1954",
  "campeche": "campeche-mexico-2004",
  "carnton": "carnton-franklin-tennessee-1864",
+ "carson": "carson-sink-nevada-1952",
  "casar": "knobby-casar-north-carolina-1979",
  "colares": "colares-brazil-operation-prato-1977",
  "damon": "damon-brazoria-texas-1965",
@@ -14,10 +15,12 @@
  "duboc": "af3532-coulommiers-france-1994",
  "edwards": "edwards-afb-1965",
  "farnsworth": "farnsworth-house-gettysburg-pa-1863",
+ "gander": "bethune-gander-1951",
  "gimbal": "gimbal-jacksonville-2015",
  "gyatt": "uss-gyatt-puerto-rico-1964",
  "haysprings": "walgren-lake-monster-hay-springs-1923",
  "jacko": "jacko-yale-bc-1884",
+ "jerome": "jerome-grand-hotel-arizona",
  "kerry": "ba94-kerry-ireland-pilots-2018",
  "lajoya": "la-joya-peru-1980",
  "langley": "langley-afb-hampton-va-2023",
@@ -53,6 +56,7 @@
  "walesville": "walesville-1954",
  "wanaque": "wanaque-reservoir-nj-1966",
  "whitehall": "whitehall-bigfoot-abair-road-1976",
+ "winsted": "winsted-wildman-1895",
  "wolfwoman": "wolf-woman-mobile-al-1971",
  "woodbooger": "woodbooger-norton-virginia-1892"
 }
