@@ -1536,29 +1536,17 @@
    "location": "Over the North Atlantic, off Gander, Newfoundland, Canada",
    "published_at": "2026-12-18T00:00:00-05:00"
   },
-  "uss-omaha-sphere-san-diego-2019": {
-   "title": "USS Omaha sphere that splashed into the sea off San Diego (July 15, 2019)",
+  "winsted-wildman-1895": {
+   "title": "The Winsted Wildman sightings (Aug 1895)",
    "type": "case",
-   "location": "San Diego, California",
-   "published_at": "2026-12-15T08:45:00-05:00"
-  },
-  "whitehall-bigfoot-abair-road-1976": {
-   "title": "The Whitehall Bigfoot, Abair Road, Whitehall, New York (Aug 1976)",
-   "type": "case",
-   "location": "Whitehall, New York",
-   "published_at": "2026-12-15T09:45:00-05:00"
+   "location": "Winsted, Connecticut",
+   "published_at": "2026-12-18T12:30:00-05:00"
   },
   "carson-sink-nevada-1952": {
    "title": "Carson Sink USAF B-25 UFO encounter (Jul 24, 1952)",
    "type": "case",
    "location": "Carson Sink, Churchill County, Nevada",
    "published_at": "2026-12-18T08:45:00-05:00"
-  },
-  "winsted-wildman-1895": {
-   "title": "The Winsted Wildman sightings (Aug 1895)",
-   "type": "case",
-   "location": "Winsted, Connecticut",
-   "published_at": "2026-12-18T09:45:00-05:00"
   },
   "jerome-grand-hotel-arizona": {
    "title": "Jerome Grand Hotel, former United Verde Hospital (Jerome, AZ)",
@@ -1755,7 +1743,6 @@
   "ohare": "ohare-airport-ufo",
   "oklahoma": "tinker-oklahoma-ufo-flap-1965",
   "old-talbott": "old-talbott-tavern-bardstown-ky-1779",
-  "omaha": "uss-omaha-sphere-san-diego-2019",
   "onondaga": "onondaga-pond-figure",
   "orly": "orly-airport-radar-ufo-1956",
   "osceola": "osceola-wi-radar-f51",
@@ -1787,6 +1774,7 @@
   "rockville": "rockville-state-sanatorium",
   "roswell": "roswell-incident",
   "sallie": "atchison-ks-sallie-house",
+  "san-diego": "san-diego-ca-silver-sphere-airport",
   "seaside": "seaside-or-lights",
   "sedona": "edge-of-the-world-sedona",
   "settle": "settle-north-yorkshire",
@@ -1833,7 +1821,6 @@
   "werewolf": "defiance-werewolf-ohio-1972",
   "westland": "westland-mi-pill-uap",
   "whaley": "whaley-house-haunting",
-  "whitehall": "whitehall-bigfoot-abair-road-1976",
   "wilsonville": "wilsonville-or-see-through-visitor",
   "winchester": "winchester-mystery-house",
   "winsted": "winsted-wildman-1895",
