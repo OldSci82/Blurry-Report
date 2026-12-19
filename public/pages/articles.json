@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "articles": [
+    {
+      "id": "2026-12-18",
+      "title": "It Came Straight Out of the Ocean",
+      "date": "2026-12-18",
+      "display_date": "Dec 18, 2026",
+      "week": "Dec 14 to 18, 2026",
+      "teaser": "This week the witnesses were mostly people trained to watch: a Navy transport crew over the North Atlantic, radar controllers at Orly and Tinker, airline pilots over Ireland and New Mexico, and RAF officers on an airfield during a NATO exercise. A Brazilian Air Force team spent weeks on an island where villagers said the lights burned them.",
+      "cover": "../images/articles/2026-12-18.jpg",
+      "cover_alt": "A still from this week's Gander, Newfoundland package: a thin, glowing reddish-orange ring tilted over a dark, choppy North Atlantic under a cloudy night sky.",
+      "article_url": "https://x.com/TheBlurryReport/status/2134085583987200048",
+      "share_url": "https://x.com/TheBlurryReport/status/2134085795321368794"
+    },
     {
       "id": "2026-12-11",
       "title": "Not Even a Cloud",
