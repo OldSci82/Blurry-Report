@@ -1553,6 +1553,30 @@
    "type": "haunted",
    "location": "Jerome, Yavapai County, Arizona",
    "published_at": "2026-12-18T18:34:59-05:00"
+  },
+  "gulf-of-mexico-b29-1952": {
+   "title": "USAF B-29 Gulf of Mexico radar encounter (Dec 6, 1952)",
+   "type": "case",
+   "location": "Usaf B-29 Radar Crew Tracked 5,000 Mph Ufos Over The Gulf Of Mexico (1952)",
+   "published_at": "2026-12-21T07:45:00-05:00"
+  },
+  "soesterberg-air-base-1979": {
+   "title": "Soesterberg Air Base black triangle encounter (Feb 3, 1979)",
+   "type": "case",
+   "location": "Soesterberg Air Base, Utrecht, Netherlands",
+   "published_at": "2026-12-21T08:45:00-05:00"
+  },
+  "crosswick-monster-ohio-1882": {
+   "title": "The Crosswick Monster of Crosswick, Ohio (May 1882)",
+   "type": "case",
+   "location": "Crosswick, Warren County, Ohio",
+   "published_at": "2026-12-21T09:45:00-05:00"
+  },
+  "baker-hotel-mineral-wells-texas": {
+   "title": "The Baker Hotel, Mineral Wells, Texas",
+   "type": "haunted",
+   "location": "Mineral Wells, Palo Pinto County, Texas",
+   "published_at": "2026-12-21T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1570,6 +1594,7 @@
   "ashtabula": "ashtabula-pendleton",
   "ba94": "ba94-kerry-ireland-pilots-2018",
   "bachelors": "bachelors-grove",
+  "baker": "baker-hotel-mineral-wells-texas",
   "bar-harbor": "bar-harbor-ufo-lights",
   "barr": "manitou-springs-barr-trail-bigfoot",
   "bass-river": "bass-river-nj-route-542-bigfoot",
@@ -1615,6 +1640,7 @@
   "conjuring": "burrillville-ri-conjuring-house",
   "coronado": "coronado-ca-hotel-del-kate-morgan",
   "crescent-eureka": "eureka-springs-ar-crescent-hotel",
+  "crosswick": "crosswick-monster-ohio-1882",
   "danvers": "danvers-state-hospital-ma-1878",
   "delphos": "delphos-ks-dry-ring",
   "disneyland": "anaheim-ca-disneyland-1968-time-traveler",
@@ -1659,6 +1685,7 @@
   "greenbrier": "greenbrier-ghost",
   "gresham": "gresham-black-triangle",
   "guadalupe": "our-lady-of-guadalupe",
+  "gulf": "gulf-of-mexico-b29-1952",
   "gulfport": "gulfport-ms-rb47-circled-bomber",
   "hampton-savannah": "savannah-ga-hampton-lillibridge-house",
   "haysprings": "walgren-lake-monster-hay-springs-1923",
@@ -1681,6 +1708,7 @@
   "joplin": "joplin-mo-morphing-metallic",
   "joshua": "joshua-ward-house-salem",
   "juarez": "juarez-valley-creature",
+  "karas": "gulf-of-mexico-b29-1952",
   "kecksburg": "kecksburg-ufo",
   "keene": "keene-nd-black-triangle",
   "kehoe": "kehoe-house-savannah",
@@ -1785,6 +1813,7 @@
   "skookumchuck": "skookumchuck-reservoir-bigfoot",
   "sloss": "sloss-furnaces",
   "slumgullion": "slumgullion-pass",
+  "soesterberg": "soesterberg-air-base-1979",
   "sonora": "sonora-ca-bigfoot-yayali",
   "sorrel": "savannah-ga-sorrel-weed-house-haunted",
   "st-anthony": "st-anthony-id-dunes-orbs",
