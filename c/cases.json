@@ -1578,17 +1578,17 @@
    "location": "Mineral Wells, Palo Pinto County, Texas",
    "published_at": "2026-12-21T18:15:00-05:00"
   },
+  "vandenberg-big-sur-1964": {
+   "title": "USAF Officer Filmed a Disc Firing Beams at an Atlas Warhead Over Big Sur (1964)",
+   "type": "case",
+   "location": "Anderson Peak near Big Sur, Monterey County / Vandenberg AFB, Santa Barbara County, California",
+   "published_at": "2026-12-22T06:47:43-05:00"
+  },
   "port-huron-f94-1952": {
    "title": "USAF F-94 Radar-Visual UFO Chase Near Port Huron, Michigan (July 29, 1952)",
    "type": "case",
    "location": "Near Port Huron and Saginaw Bay, St",
    "published_at": "2026-12-22T07:45:00-05:00"
-  },
-  "vandenberg-big-sur-1964": {
-   "title": "USAF Lt. Robert Jacobs and the Vandenberg AFB Missile-Test UFO Film (Sept 15, 1964)",
-   "type": "case",
-   "location": "Usaf Officer Filmed A Disc Firing Beams At An Atlas Warhead Over Big Sur (1964)",
-   "published_at": "2026-12-22T08:45:00-05:00"
   },
   "shunka-warakin-ennis-1886": {
    "title": "The Shunka Warakin of Ennis, Montana (1886)",
@@ -1625,6 +1625,7 @@
   "beaufort": "beaufort-nc-hammock-house",
   "benewah": "st-maries-id-benewah-knocks",
   "bethune": "bethune-gander-1951",
+  "big-sur": "vandenberg-big-sur-1964",
   "bird-cage": "tombstone-az-bird-cage-theatre",
   "bladenboro": "bladenboro-beast",
   "bobby": "wilder-ky-bobby-mackeys-haunted",
