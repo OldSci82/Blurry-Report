@@ -1577,6 +1577,30 @@
    "type": "haunted",
    "location": "Mineral Wells, Palo Pinto County, Texas",
    "published_at": "2026-12-21T18:15:00-05:00"
+  },
+  "port-huron-f94-1952": {
+   "title": "USAF F-94 Radar-Visual UFO Chase Near Port Huron, Michigan (July 29, 1952)",
+   "type": "case",
+   "location": "Near Port Huron and Saginaw Bay, St",
+   "published_at": "2026-12-22T07:45:00-05:00"
+  },
+  "vandenberg-big-sur-1964": {
+   "title": "USAF Lt. Robert Jacobs and the Vandenberg AFB Missile-Test UFO Film (Sept 15, 1964)",
+   "type": "case",
+   "location": "Usaf Officer Filmed A Disc Firing Beams At An Atlas Warhead Over Big Sur (1964)",
+   "published_at": "2026-12-22T08:45:00-05:00"
+  },
+  "shunka-warakin-ennis-1886": {
+   "title": "The Shunka Warakin of Ennis, Montana (1886)",
+   "type": "case",
+   "location": "Ennis, Madison County, Montana",
+   "published_at": "2026-12-22T09:45:00-05:00"
+  },
+  "mcraven-house-vicksburg-1797": {
+   "title": "McRaven House, Vicksburg, Mississippi",
+   "type": "haunted",
+   "location": "Vicksburg, Warren County, Mississippi",
+   "published_at": "2026-12-22T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1653,6 +1677,7 @@
   "ellsworth-newell": "newell-sd-ellsworth-mario-woods",
   "elmwood": "elmwood-wi",
   "enfield": "enfield-poltergeist",
+  "ennis": "shunka-warakin-ennis-1886",
   "erie": "erie-co-black-chevron",
   "exeter": "exeter-incident",
   "fairbanks": "fairbanks-ak-jal1628",
@@ -1745,6 +1770,7 @@
   "mantell": "godman-mantell",
   "marfa": "marfa-lights",
   "mcminnville": "mcminnville-or-two-frames",
+  "mcraven": "mcraven-house-vicksburg-1797",
   "menger": "menger-hotel-san-antonio-tx",
   "mercer": "mercer-house-savannah-1981",
   "mercerhouse": "mercer-house-savannah-1981",
@@ -1788,6 +1814,8 @@
   "point-lookout": "point-lookout-lighthouse-md",
   "point-pleasant": "point-pleasant-mothman",
   "pontefract": "pontefract-black-monk",
+  "port": "port-huron-f94-1952",
+  "porthuron": "port-huron-f94-1952",
   "portland-oregon": "portland-or-nina-shanghai-tunnels",
   "pram": "ancient-ram-inn-pram",
   "prim": "prim-arkansas",
@@ -1808,6 +1836,7 @@
   "settle": "settle-north-yorkshire",
   "seymour": "seymour-ct-hell-house",
   "shawnee": "lake-shawnee-amusement-park",
+  "shunka": "shunka-warakin-ennis-1886",
   "sister-lakes": "sister-lakes-monster",
   "skinwalker": "uintah-skinwalker-ranch",
   "skookumchuck": "skookumchuck-reservoir-bigfoot",
@@ -1838,6 +1867,7 @@
   "tuttle": "tuttle-ok-canadian-river-bigfoot",
   "us95": "us95-nv-gray-figures",
   "valentich": "valentich-bass-strait-1978",
+  "vandenberg": "vandenberg-big-sur-1964",
   "vassalboro": "vassalboro-mill-captain",
   "villisca": "villisca-axe-murder-house",
   "walesville": "walesville-1954",
