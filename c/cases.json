@@ -1602,6 +1602,18 @@
    "location": "Vicksburg, Warren County, Mississippi",
    "published_at": "2026-12-22T18:15:00-05:00"
   },
+  "devils-tramping-ground-bear-creek-nc": {
+   "title": "The Devil's Tramping Ground of Bear Creek, North Carolina",
+   "type": "case",
+   "location": "Bear Creek, Chatham County, North Carolina",
+   "published_at": "2026-12-23T09:45:00-05:00"
+  },
+  "st-albans-sanatorium-radford-va-1916": {
+   "title": "St. Albans Sanatorium, Radford, Virginia (1892)",
+   "type": "haunted",
+   "location": "Overlooking Radford, Pulaski County, Virginia",
+   "published_at": "2026-12-23T18:15:00-05:00"
+  },
   "kirtland-afb-runway-ufo-1957": {
    "title": "Kirtland AFB Runway UFO and Radar Encounter (Nov 4, 1957)",
    "type": "case",
@@ -1614,17 +1626,17 @@
    "location": "Near Coulommiers and Paris, Seine-et-Marne, France",
    "published_at": "2026-12-23T08:45:00-05:00"
   },
-  "devils-tramping-ground-bear-creek-nc": {
-   "title": "The Devil's Tramping Ground of Bear Creek, North Carolina",
+  "chilean-navy-helicopter-valparaiso-2014": {
+   "title": "Chilean Navy Helicopter Infrared UFO off Valparaíso, Chile (Nov 11, 2014)",
    "type": "case",
-   "location": "Bear Creek, Chatham County, North Carolina",
-   "published_at": "2026-12-23T09:45:00-05:00"
+   "location": "Off Valparaíso, Valparaíso Region, Chile",
+   "published_at": "2026-12-23T07:45:00-05:00"
   },
-  "st-albans-sanatorium-radford-va-1916": {
-   "title": "St. Albans Sanatorium, Radford, Virginia (1892)",
-   "type": "haunted",
-   "location": "Overlooking Radford, Pulaski County, Virginia",
-   "published_at": "2026-12-23T18:15:00-05:00"
+  "our-lady-of-zeitoun-cairo-1968": {
+   "title": "Our Lady of Zeitoun apparitions, Cairo, Egypt (Apr 2, 1968 to May 29, 1971)",
+   "type": "case",
+   "location": "Zeitoun, Cairo, Egypt",
+   "published_at": "2026-12-23T08:45:00-05:00"
   }
  },
  "aliases": {
@@ -1684,6 +1696,8 @@
   "chessie": "chessie-kent-island",
   "chester-cheshire": "chester-castle",
   "chester-new-york": "chester-ny-triangle-ufo",
+  "chilean": "chilean-navy-helicopter-valparaiso-2014",
+  "chilean-navy-valparaiso": "chilean-navy-helicopter-valparaiso-2014",
   "chili": "chili-ny-orbs-follow-truck",
   "chupacabra": "canovanas-chupacabra",
   "cody": "cedar-mountain-cody",
@@ -1773,6 +1787,7 @@
   "kirtland": "kirtland-afb-runway-ufo-1957",
   "kirtland-1957": "kirtland-afb-runway-ufo-1957",
   "knobby": "knobby-casar-north-carolina-1979",
+  "lady-1968": "our-lady-of-zeitoun-cairo-1968",
   "lake-crescent": "lake-crescent-bigfoot",
   "lake-galena": "lake-galena-dam-four-lights",
   "lake-lanier": "lake-lanier-ga-lady-of-the-lake",
@@ -1919,6 +1934,7 @@
   "woodbooger": "woodbooger-norton-virginia-1892",
   "wrightsville": "wrightsville-beach-nc-orbs",
   "wurtsmith": "oscoda-mi-wurtsmith-tanker-chase",
-  "zamora": "socorro-zamora"
+  "zamora": "socorro-zamora",
+  "zeitoun": "our-lady-of-zeitoun-cairo-1968"
  }
 }
