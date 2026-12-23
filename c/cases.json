@@ -1601,11 +1601,36 @@
    "type": "haunted",
    "location": "Vicksburg, Warren County, Mississippi",
    "published_at": "2026-12-22T18:15:00-05:00"
+  },
+  "kirtland-afb-runway-ufo-1957": {
+   "title": "Kirtland AFB Runway UFO and Radar Encounter (Nov 4, 1957)",
+   "type": "case",
+   "location": "Kirtland Afb Runway Ufo And Radar Encounter, Albuquerque, New Mexico (1957)",
+   "published_at": "2026-12-23T07:45:00-05:00"
+  },
+  "air-france-3532-paris-ufo-1994": {
+   "title": "Air France Flight 3532 Giant Disc Over Paris (Jan 28, 1994)",
+   "type": "case",
+   "location": "Near Coulommiers and Paris, Seine-et-Marne, France",
+   "published_at": "2026-12-23T08:45:00-05:00"
+  },
+  "devils-tramping-ground-bear-creek-nc": {
+   "title": "The Devil's Tramping Ground of Bear Creek, North Carolina",
+   "type": "case",
+   "location": "Bear Creek, Chatham County, North Carolina",
+   "published_at": "2026-12-23T09:45:00-05:00"
+  },
+  "st-albans-sanatorium-radford-va-1916": {
+   "title": "St. Albans Sanatorium, Radford, Virginia (1892)",
+   "type": "haunted",
+   "location": "Overlooking Radford, Pulaski County, Virginia",
+   "published_at": "2026-12-23T18:15:00-05:00"
   }
  },
  "aliases": {
   "aa2292": "american-airlines-2292-new-mexico-2021",
   "adams": "adams-house",
+  "af3532": "air-france-3532-paris-ufo-1994",
   "aguadilla": "aguadilla-pr-uap-2013",
   "alameda": "alameda-ca-the-hornets-crew",
   "alcatraz": "san-francisco-ca-alcatraz-cell-14d",
@@ -1622,6 +1647,7 @@
   "bar-harbor": "bar-harbor-ufo-lights",
   "barr": "manitou-springs-barr-trail-bigfoot",
   "bass-river": "bass-river-nj-route-542-bigfoot",
+  "bearcreek": "devils-tramping-ground-bear-creek-nc",
   "beaufort": "beaufort-nc-hammock-house",
   "benewah": "st-maries-id-benewah-knocks",
   "bethune": "bethune-gander-1951",
@@ -1693,6 +1719,7 @@
   "fort-monmouth": "fort-monmouth-nj-too-fast-to-track",
   "fort-washakie": "fort-washakie-wy-ghost-soldier",
   "fouke": "fouke-monster",
+  "france": "air-france-3532-paris-ufo-1994",
   "franklin-cleveland": "franklin-castle",
   "freeport": "freeport-me-candy-shop-attic",
   "fresno": "fresno-nightcrawler",
@@ -1743,7 +1770,8 @@
   "killian": "killian-williamsport-pa",
   "kingsport": "kingsport-tn-teardrop-ufo",
   "kirksville": "kirksville-mo-circling-lights",
-  "kirtland": "kirtland-nm-it-fell-in-behind",
+  "kirtland": "kirtland-afb-runway-ufo-1957",
+  "kirtland-1957": "kirtland-afb-runway-ufo-1957",
   "knobby": "knobby-casar-north-carolina-1979",
   "lake-crescent": "lake-crescent-bigfoot",
   "lake-galena": "lake-galena-dam-four-lights",
@@ -1846,11 +1874,13 @@
   "soesterberg": "soesterberg-air-base-1979",
   "sonora": "sonora-ca-bigfoot-yayali",
   "sorrel": "savannah-ga-sorrel-weed-house-haunted",
+  "st-albans": "st-albans-sanatorium-radford-va-1916",
   "st-anthony": "st-anthony-id-dunes-orbs",
   "st-augustine": "st-augustine-lighthouse",
   "st-ignatius": "colfax-st-ignatius-hospital",
   "st-louis": "st-louis-cemetery-no-1-new-orleans-1789",
   "st-paul": "st-paul-mn-mounds-theatre",
+  "stalbans": "st-albans-sanatorium-radford-va-1916",
   "stanley": "stanley-hotel-estes-park",
   "ste-genevieve": "ste-genevieve-lights",
   "sturdivant": "sturdivant-hall-selma-alabama-1856",
@@ -1863,6 +1893,7 @@
   "tinker": "tinker-oklahoma-ufo-flap-1965",
   "titusville": "titusville-fl-merritt-island-bigfoot",
   "tombstone": "tombstone-az-bird-cage-theatre",
+  "tramping": "devils-tramping-ground-bear-creek-nc",
   "travis": "travis-walton",
   "troy": "troy-oh-cornfield-bigfoot",
   "tuttle": "tuttle-ok-canadian-river-bigfoot",
