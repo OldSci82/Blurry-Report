@@ -1637,6 +1637,30 @@
    "type": "case",
    "location": "Near Coulommiers and Paris, Seine-et-Marne, France",
    "published_at": "2026-12-23T08:45:00-05:00"
+  },
+  "rogue-river-oregon-1949": {
+   "title": "Rogue River NACA UFO sighting (May 24, 1949)",
+   "type": "case",
+   "location": "Gold Beach, Curry County, Oregon",
+   "published_at": "2026-12-24T07:45:00-05:00"
+  },
+  "pam-reynolds-phoenix-1991": {
+   "title": "Pam Reynolds near-death experience (Aug 1991)",
+   "type": "case",
+   "location": "Barrow Neurological Institute, Phoenix, Arizona",
+   "published_at": "2026-12-24T08:45:00-05:00"
+  },
+  "black-dog-meriden-connecticut-1898": {
+   "title": "Black Dog of the Hanging Hills, Meriden, CT (1898)",
+   "type": "case",
+   "location": "Meriden, New Haven County, Connecticut",
+   "published_at": "2026-12-24T09:45:00-05:00"
+  },
+  "driskill-hotel-austin-1886": {
+   "title": "The Driskill Hotel haunting, Austin, TX (1886)",
+   "type": "haunted",
+   "location": "The Driskill Hotel, Austin, Travis County, Texas",
+   "published_at": "2026-12-24T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1665,6 +1689,7 @@
   "bethune": "bethune-gander-1951",
   "big-sur": "vandenberg-big-sur-1964",
   "bird-cage": "tombstone-az-bird-cage-theatre",
+  "black-dog": "black-dog-meriden-connecticut-1898",
   "bladenboro": "bladenboro-beast",
   "bobby": "wilder-ky-bobby-mackeys-haunted",
   "borden": "fall-river-borden",
@@ -1710,6 +1735,7 @@
   "delphos": "delphos-ks-dry-ring",
   "disneyland": "anaheim-ca-disneyland-1968-time-traveler",
   "dover": "dover-demon",
+  "driskill": "driskill-hotel-austin-1886",
   "dublin": "dublin-pa-craft-tavern-boy",
   "durupinar": "durupinar-formation",
   "eastern-state": "eastern-state-penitentiary",
@@ -1818,6 +1844,7 @@
   "menger": "menger-hotel-san-antonio-tx",
   "mercer": "mercer-house-savannah-1981",
   "mercerhouse": "mercer-house-savannah-1981",
+  "meriden": "black-dog-meriden-connecticut-1898",
   "minnesota": "minnesota-iceman",
   "mobile": "wolf-woman-mobile-al-1971",
   "monroe-mothman": "monroe-county-mothman",
@@ -1870,8 +1897,10 @@
   "reformatory": "ohio-state-reformatory-mansfield-oh",
   "rendlesham": "rendlesham-forest",
   "reno": "reno-nv-silver-wing",
+  "reynolds": "pam-reynolds-phoenix-1991",
   "rock-springs": "rock-springs-wy-jim-bridger",
   "rockville": "rockville-state-sanatorium",
+  "rogue": "rogue-river-oregon-1949",
   "roswell": "roswell-incident",
   "sallie": "atchison-ks-sallie-house",
   "san-diego": "san-diego-ca-silver-sphere-airport",
