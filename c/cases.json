@@ -1661,6 +1661,30 @@
    "type": "case",
    "location": "Near Coulommiers and Paris, Seine-et-Marne, France",
    "published_at": "2026-12-23T08:45:00-05:00"
+  },
+  "bellefontaine-f86-sabre-1952": {
+   "title": "Bellefontaine F-86 Sabre Radar-Visual UFO Intercept (Aug 1, 1952)",
+   "type": "case",
+   "location": "Bellefontaine Ohio 1952 F-86 Sabre Radar-Visual Ufo Intercept",
+   "published_at": "2026-12-25T07:45:00-05:00"
+  },
+  "maria-tennis-shoe-seattle-1977": {
+   "title": "Maria's Tennis Shoe Near-Death Experience (Seattle, WA, 1977)",
+   "type": "case",
+   "location": "Maria'S Tennis Shoe Near-Death Experience (Seattle, Wa, 1977)",
+   "published_at": "2026-12-25T08:45:00-05:00"
+  },
+  "sinkhole-sam-inman-kansas-1952": {
+   "title": "Sinkhole Sam of Inman, Kansas (Nov 1952)",
+   "type": "case",
+   "location": "Inman, McPherson County, Kansas",
+   "published_at": "2026-12-25T09:45:00-05:00"
+  },
+  "rolling-hills-asylum-east-bethany-1827": {
+   "title": "Rolling Hills Asylum, East Bethany, New York (1827)",
+   "type": "haunted",
+   "location": "East Bethany, Genesee County, New York",
+   "published_at": "2026-12-25T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1685,7 +1709,9 @@
   "bass-river": "bass-river-nj-route-542-bigfoot",
   "bearcreek": "devils-tramping-ground-bear-creek-nc",
   "beaufort": "beaufort-nc-hammock-house",
+  "bellefontaine": "bellefontaine-f86-sabre-1952",
   "benewah": "st-maries-id-benewah-knocks",
+  "bethany": "rolling-hills-asylum-east-bethany-1827",
   "bethune": "bethune-gander-1951",
   "big-sur": "vandenberg-big-sur-1964",
   "bird-cage": "tombstone-az-bird-cage-theatre",
@@ -1781,6 +1807,7 @@
   "gulf": "gulf-of-mexico-b29-1952",
   "gulfport": "gulfport-ms-rb47-circled-bomber",
   "hampton-savannah": "savannah-ga-hampton-lillibridge-house",
+  "harborview": "maria-tennis-shoe-seattle-1977",
   "haysprings": "walgren-lake-monster-hay-springs-1923",
   "haywood": "haywood-county-lights",
   "hillyard": "spokane-hillyard-masonic-temple",
@@ -1790,6 +1817,7 @@
   "hudson-valley": "hudson-valley-ny-a-city-of-lights",
   "hunt-county": "hunt-county-tx",
   "independence": "independence-mo-paranormal-pursuit",
+  "inman": "sinkhole-sam-inman-kansas-1952",
   "jacko": "jacko-yale-bc-1884",
   "jackson": "jackson-tn-triangle-lights",
   "jal1628": "fairbanks-ak-jal1628",
@@ -1839,6 +1867,7 @@
   "madeline": "kings-tavern-natchez-mississippi-1789",
   "mantell": "godman-mantell",
   "marfa": "marfa-lights",
+  "maria": "maria-tennis-shoe-seattle-1977",
   "mcminnville": "mcminnville-or-two-frames",
   "mcraven": "mcraven-house-vicksburg-1797",
   "menger": "menger-hotel-san-antonio-tx",
@@ -1901,6 +1930,7 @@
   "rock-springs": "rock-springs-wy-jim-bridger",
   "rockville": "rockville-state-sanatorium",
   "rogue": "rogue-river-oregon-1949",
+  "rolling": "rolling-hills-asylum-east-bethany-1827",
   "roswell": "roswell-incident",
   "sallie": "atchison-ks-sallie-house",
   "san-diego": "san-diego-ca-silver-sphere-airport",
@@ -1910,6 +1940,7 @@
   "seymour": "seymour-ct-hell-house",
   "shawnee": "lake-shawnee-amusement-park",
   "shunka": "shunka-warakin-ennis-1886",
+  "sinkhole": "sinkhole-sam-inman-kansas-1952",
   "sister-lakes": "sister-lakes-monster",
   "skinwalker": "uintah-skinwalker-ranch",
   "skookumchuck": "skookumchuck-reservoir-bigfoot",
