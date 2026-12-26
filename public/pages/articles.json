@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-26",
   "articles": [
+    {
+      "id": "2026-12-25",
+      "title": "They Locked On at 48,000 Feet",
+      "date": "2026-12-25",
+      "display_date": "Dec 25, 2026",
+      "week": "Dec 21 to 25, 2026",
+      "teaser": "This week the witnesses were mostly people whose job was to trust instruments and keep calm under pressure: Air Force fighter pilots scrambled to their aircraft's ceiling, a B-29 radar crew over the Gulf of Mexico, NATO guards on an F-15 alert line, a Vandenberg missile-range camera officer, a Chilean Navy helicopter crew, and two NACA aerospace engineers with Navy binoculars.",
+      "cover": "../images/articles/2026-12-25.jpg",
+      "cover_alt": "A still from this week's Bellefontaine, Ohio package: the view from inside an F-86 Sabre cockpit looking past the canopy frame at a silver disc hovering above a bright white cloud deck under a deep high-altitude blue sky.",
+      "article_url": "https://x.com/TheBlurryReport/status/2136830178873508313",
+      "share_url": "https://x.com/TheBlurryReport/status/2136830263271588040"
+    },
     {
       "id": "2026-12-18",
       "title": "It Came Straight Out of the Ocean",
