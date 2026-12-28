@@ -1674,23 +1674,34 @@
    "location": "East Bethany, Genesee County, New York",
    "published_at": "2026-12-25T18:15:00-05:00"
   },
-  "kirtland-afb-runway-ufo-1957": {
-   "title": "Kirtland AFB Runway UFO and Radar Encounter (Nov 4, 1957)",
+  "nenana-murphy-dome-f94-radar-1952": {
+   "title": "Nenana Murphy Dome Radar and F-94 UFO Intercept (Jan 22, 1952)",
    "type": "case",
-   "location": "Kirtland Afb Runway Ufo And Radar Encounter, Albuquerque, New Mexico (1957)",
-   "published_at": "2026-12-23T07:45:00-05:00"
+   "location": "Nenana Alaska 1952 Murphy Dome Radar And F-94 Ufo Intercept",
+   "published_at": "2026-12-28T07:45:00-05:00"
   },
-  "air-france-3532-paris-ufo-1994": {
-   "title": "Air France Flight 3532 Giant Disc Over Paris (Jan 28, 1994)",
+  "george-ritchie-abilene-1943": {
+   "title": "George Ritchie Near-Death Experience (Camp Barkeley near Abilene, TX, 1943)",
    "type": "case",
-   "location": "Near Coulommiers and Paris, Seine-et-Marne, France",
-   "published_at": "2026-12-23T08:45:00-05:00"
+   "location": "George Ritchie Near-Death Experience (Abilene, Tx, 1943)",
+   "published_at": "2026-12-28T08:45:00-05:00"
+  },
+  "elizabeth-lake-dragon-california-1886": {
+   "title": "The Fiery Dragon of Elizabeth Lake, California (July 1886)",
+   "type": "case",
+   "location": "Elizabeth Lake, Los Angeles County, California",
+   "published_at": "2026-12-28T09:45:00-05:00"
+  },
+  "traverse-city-state-hospital-michigan-1885": {
+   "title": "Traverse City State Hospital, Traverse City, Michigan (1885)",
+   "type": "haunted",
+   "location": "Traverse City, Grand Traverse County, Michigan",
+   "published_at": "2026-12-28T18:15:00-05:00"
   }
  },
  "aliases": {
   "aa2292": "american-airlines-2292-new-mexico-2021",
   "adams": "adams-house",
-  "af3532": "air-france-3532-paris-ufo-1994",
   "aguadilla": "aguadilla-pr-uap-2013",
   "alameda": "alameda-ca-the-hornets-crew",
   "alcatraz": "san-francisco-ca-alcatraz-cell-14d",
@@ -1753,6 +1764,7 @@
   "chupacabra": "canovanas-chupacabra",
   "cody": "cedar-mountain-cody",
   "coeur": "coeur-dalene-rectangle",
+  "commons": "traverse-city-state-hospital-michigan-1885",
   "conjuring": "burrillville-ri-conjuring-house",
   "coronado": "coronado-ca-hotel-del-kate-morgan",
   "crescent-eureka": "eureka-springs-ar-crescent-hotel",
@@ -1761,11 +1773,13 @@
   "delphos": "delphos-ks-dry-ring",
   "disneyland": "anaheim-ca-disneyland-1968-time-traveler",
   "dover": "dover-demon",
+  "dragon": "elizabeth-lake-dragon-california-1886",
   "driskill": "driskill-hotel-austin-1886",
   "dublin": "dublin-pa-craft-tavern-boy",
   "durupinar": "durupinar-formation",
   "eastern-state": "eastern-state-penitentiary",
   "edmore": "edmore-mi-michigan-relics",
+  "elizabeth": "elizabeth-lake-dragon-california-1886",
   "ellsworth-1953": "rapid-city-sd-ellsworth-1953",
   "ellsworth-newell": "newell-sd-ellsworth-mario-woods",
   "elmwood": "elmwood-wi",
@@ -1785,7 +1799,6 @@
   "fort-monmouth": "fort-monmouth-nj-too-fast-to-track",
   "fort-washakie": "fort-washakie-wy-ghost-soldier",
   "fouke": "fouke-monster",
-  "france": "air-france-3532-paris-ufo-1994",
   "franklin-cleveland": "franklin-castle",
   "freeport": "freeport-me-candy-shop-attic",
   "fresno": "fresno-nightcrawler",
@@ -1794,6 +1807,7 @@
   "gander": "bethune-gander-1951",
   "garrettsville": "garrettsville-ohio-flap",
   "gary": "gary-tx-nawac-creek-bed",
+  "george": "george-ritchie-abilene-1943",
   "gevaudan": "beast-of-gevaudan",
   "gillette": "gillette-wy-rotating-lights",
   "gimbal": "gimbal-jacksonville-2015",
@@ -1838,8 +1852,6 @@
   "killian": "killian-williamsport-pa",
   "kingsport": "kingsport-tn-teardrop-ufo",
   "kirksville": "kirksville-mo-circling-lights",
-  "kirtland": "kirtland-afb-runway-ufo-1957",
-  "kirtland-1957": "kirtland-afb-runway-ufo-1957",
   "knobby": "knobby-casar-north-carolina-1979",
   "lady-1968": "our-lady-of-zeitoun-cairo-1968",
   "lake-crescent": "lake-crescent-bigfoot",
@@ -1887,6 +1899,7 @@
   "myrtles": "myrtles-plantation",
   "nash": "norfolk-va-nash-fortenberry",
   "natchez": "kings-tavern-natchez-mississippi-1789",
+  "nenana": "nenana-murphy-dome-f94-radar-1952",
   "new-albany": "new-albany-in-sugar-shoppe-frederick",
   "new-jersey": "new-jersey-ufo-sightings",
   "newburgh": "newburgh-ny-haunted-brewery",
@@ -1927,6 +1940,7 @@
   "rendlesham": "rendlesham-forest",
   "reno": "reno-nv-silver-wing",
   "reynolds": "pam-reynolds-phoenix-1991",
+  "ritchie": "george-ritchie-abilene-1943",
   "rock-springs": "rock-springs-wy-jim-bridger",
   "rockville": "rockville-state-sanatorium",
   "rogue": "rogue-river-oregon-1949",
@@ -1968,6 +1982,7 @@
   "titusville": "titusville-fl-merritt-island-bigfoot",
   "tombstone": "tombstone-az-bird-cage-theatre",
   "tramping": "devils-tramping-ground-bear-creek-nc",
+  "traverse": "traverse-city-state-hospital-michigan-1885",
   "travis": "travis-walton",
   "troy": "troy-oh-cornfield-bigfoot",
   "tuttle": "tuttle-ok-canadian-river-bigfoot",
