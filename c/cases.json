@@ -1697,6 +1697,30 @@
    "type": "haunted",
    "location": "Traverse City, Grand Traverse County, Michigan",
    "published_at": "2026-12-28T18:15:00-05:00"
+  },
+  "vinther-sioux-city-1951": {
+   "title": "Sioux City mystery aircraft encounter (Jan 20, 1951)",
+   "type": "case",
+   "location": "Sioux City Iowa 1951: Airline Captain'S Ufo Reverses Course In An Instant",
+   "published_at": "2026-12-29T07:45:00-05:00"
+  },
+  "pontmain-our-lady-of-hope-1871": {
+   "title": "Our Lady of Hope apparition, Pontmain (Jan 17, 1871)",
+   "type": "case",
+   "location": "Pontmain France 1871: Our Lady Of Hope Appears As An Army Approaches",
+   "published_at": "2026-12-29T08:45:00-05:00"
+  },
+  "tuttle-bottoms-monster-harrisburg-1963": {
+   "title": "Tuttle Bottoms Monster, Harrisburg (Aug 1963)",
+   "type": "case",
+   "location": "Harrisburg, Saline County, Illinois",
+   "published_at": "2026-12-29T09:45:00-05:00"
+  },
+  "demon-cat-us-capitol-1860s": {
+   "title": "Demon Cat of the US Capitol (1860s)",
+   "type": "haunted",
+   "location": "Washington, D.C",
+   "published_at": "2026-12-29T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1771,6 +1795,8 @@
   "crosswick": "crosswick-monster-ohio-1882",
   "danvers": "danvers-state-hospital-ma-1878",
   "delphos": "delphos-ks-dry-ring",
+  "demon-washington": "demon-cat-us-capitol-1860s",
+  "demoncat": "demon-cat-us-capitol-1860s",
   "disneyland": "anaheim-ca-disneyland-1968-time-traveler",
   "dover": "dover-demon",
   "driskill": "driskill-hotel-austin-1886",
@@ -1821,6 +1847,7 @@
   "gulfport": "gulfport-ms-rb47-circled-bomber",
   "hampton-savannah": "savannah-ga-hampton-lillibridge-house",
   "harborview": "maria-tennis-shoe-seattle-1977",
+  "harrisburg": "tuttle-bottoms-monster-harrisburg-1963",
   "haysprings": "walgren-lake-monster-hay-springs-1923",
   "haywood": "haywood-county-lights",
   "hillyard": "spokane-hillyard-masonic-temple",
@@ -1852,6 +1879,7 @@
   "kingsport": "kingsport-tn-teardrop-ufo",
   "kirksville": "kirksville-mo-circling-lights",
   "knobby": "knobby-casar-north-carolina-1979",
+  "lady-1871": "pontmain-our-lady-of-hope-1871",
   "lady-1968": "our-lady-of-zeitoun-cairo-1968",
   "lake-crescent": "lake-crescent-bigfoot",
   "lake-galena": "lake-galena-dam-four-lights",
@@ -1926,6 +1954,7 @@
   "point-lookout": "point-lookout-lighthouse-md",
   "point-pleasant": "point-pleasant-mothman",
   "pontefract": "pontefract-black-monk",
+  "pontmain": "pontmain-our-lady-of-hope-1871",
   "port": "port-huron-f94-1952",
   "porthuron": "port-huron-f94-1952",
   "portland-oregon": "portland-or-nina-shanghai-tunnels",
@@ -1953,6 +1982,7 @@
   "seymour": "seymour-ct-hell-house",
   "shawnee": "lake-shawnee-amusement-park",
   "shunka": "shunka-warakin-ennis-1886",
+  "sioux": "vinther-sioux-city-1951",
   "sister-lakes": "sister-lakes-monster",
   "skinwalker": "uintah-skinwalker-ranch",
   "skookumchuck": "skookumchuck-reservoir-bigfoot",
@@ -1984,12 +2014,14 @@
   "traverse": "traverse-city-state-hospital-michigan-1885",
   "travis": "travis-walton",
   "troy": "troy-oh-cornfield-bigfoot",
-  "tuttle": "tuttle-ok-canadian-river-bigfoot",
+  "tuttle-1963": "tuttle-bottoms-monster-harrisburg-1963",
+  "tuttle-2025": "tuttle-ok-canadian-river-bigfoot",
   "us95": "us95-nv-gray-figures",
   "valentich": "valentich-bass-strait-1978",
   "vandenberg": "vandenberg-big-sur-1964",
   "vassalboro": "vassalboro-mill-captain",
   "villisca": "villisca-axe-murder-house",
+  "vinther": "vinther-sioux-city-1951",
   "walesville": "walesville-1954",
   "walgren": "walgren-lake-monster-hay-springs-1923",
   "washburn": "washburn-wi",
