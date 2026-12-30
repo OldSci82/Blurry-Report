@@ -1721,6 +1721,30 @@
    "type": "haunted",
    "location": "Washington, D.C",
    "published_at": "2026-12-29T18:15:00-05:00"
+  },
+  "flight-105-boise-idaho-1947": {
+   "title": "United Airlines Flight 105 UFO sighting (Jul 4, 1947)",
+   "type": "case",
+   "location": "Boise Idaho 1947: United Airlines Crew Chases Nine Discs Across The Twilight Sky",
+   "published_at": "2026-12-30T07:45:00-05:00"
+  },
+  "our-lady-of-knock-ireland-1879": {
+   "title": "Our Lady of Knock apparition (Aug 21, 1879)",
+   "type": "case",
+   "location": "Knock Ireland 1879: Fifteen Villagers Stand In Pouring Rain Before A Luminous Church Vision",
+   "published_at": "2026-12-30T08:45:00-05:00"
+  },
+  "dwayyo-middletown-maryland-1965": {
+   "title": "The Dwayyo of Middletown, Maryland (Nov 1965)",
+   "type": "case",
+   "location": "Middletown, Frederick County, Maryland",
+   "published_at": "2026-12-30T09:45:00-05:00"
+  },
+  "pfister-hotel-milwaukee-1893": {
+   "title": "The Pfister Hotel hauntings, Milwaukee, Wisconsin (opened 1893)",
+   "type": "haunted",
+   "location": "Milwaukee, Wisconsin",
+   "published_at": "2026-12-30T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1802,6 +1826,7 @@
   "driskill": "driskill-hotel-austin-1886",
   "dublin": "dublin-pa-craft-tavern-boy",
   "durupinar": "durupinar-formation",
+  "dwayyo": "dwayyo-middletown-maryland-1965",
   "eastern-state": "eastern-state-penitentiary",
   "edmore": "edmore-mi-michigan-relics",
   "elizabeth": "elizabeth-lake-dragon-california-1886",
@@ -1818,6 +1843,8 @@
   "fatima": "fatima-miracle-of-the-sun",
   "flathead": "flathead-lake-monster",
   "fletchertown": "fletchertown-road-goatman",
+  "flight": "flight-105-boise-idaho-1947",
+  "flight105": "flight-105-boise-idaho-1947",
   "florence": "florence-sc-airport-saucer",
   "forks": "forks-wa-bigfoot",
   "fort-delaware": "fort-delaware-pea-patch-de-1863",
@@ -1879,7 +1906,9 @@
   "kingsport": "kingsport-tn-teardrop-ufo",
   "kirksville": "kirksville-mo-circling-lights",
   "knobby": "knobby-casar-north-carolina-1979",
+  "knock": "our-lady-of-knock-ireland-1879",
   "lady-1871": "pontmain-our-lady-of-hope-1871",
+  "lady-1879": "our-lady-of-knock-ireland-1879",
   "lady-1968": "our-lady-of-zeitoun-cairo-1968",
   "lake-crescent": "lake-crescent-bigfoot",
   "lake-galena": "lake-galena-dam-four-lights",
@@ -1948,6 +1977,7 @@
   "peapatch": "fort-delaware-pea-patch-de-1863",
   "pennhurst": "pennhurst-haunt",
   "pepie": "pepie-lake-pepin-bounty",
+  "pfister": "pfister-hotel-milwaukee-1893",
   "phoenix-arizona": "phoenix-lights",
   "piney": "piney-woods-tx-figure-deer",
   "pittock": "pittock-mansion-portland-or",
