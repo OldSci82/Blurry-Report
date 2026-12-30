@@ -1728,17 +1728,17 @@
    "location": "Boise Idaho 1947: United Airlines Crew Chases Nine Discs Across The Twilight Sky",
    "published_at": "2026-12-30T08:45:00-05:00"
   },
+  "dwayyo-middletown-maryland-1965": {
+   "title": "Middletown Maryland 1965 Dwayyo: The Six-Foot Wolf-Man That Put a Whole County on Edge",
+   "type": "case",
+   "location": "Middletown, Frederick County, Maryland",
+   "published_at": "2026-12-30T11:45:00-05:00"
+  },
   "our-lady-of-knock-ireland-1879": {
    "title": "Our Lady of Knock apparition (Aug 21, 1879)",
    "type": "case",
    "location": "Knock Ireland 1879: Fifteen Villagers Stand In Pouring Rain Before A Luminous Church Vision",
    "published_at": "2026-12-30T08:45:00-05:00"
-  },
-  "dwayyo-middletown-maryland-1965": {
-   "title": "The Dwayyo of Middletown, Maryland (Nov 1965)",
-   "type": "case",
-   "location": "Middletown, Frederick County, Maryland",
-   "published_at": "2026-12-30T09:45:00-05:00"
   },
   "pfister-hotel-milwaukee-1893": {
    "title": "The Pfister Hotel hauntings, Milwaukee, Wisconsin (opened 1893)",
@@ -1942,6 +1942,7 @@
   "mercer": "mercer-house-savannah-1981",
   "mercerhouse": "mercer-house-savannah-1981",
   "meriden": "black-dog-meriden-connecticut-1898",
+  "middletown": "dwayyo-middletown-maryland-1965",
   "minnesota": "minnesota-iceman",
   "mobile": "wolf-woman-mobile-al-1971",
   "monroe-mothman": "monroe-county-mothman",
