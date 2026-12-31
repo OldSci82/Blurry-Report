@@ -1745,6 +1745,30 @@
    "type": "haunted",
    "location": "Milwaukee, Wisconsin",
    "published_at": "2026-12-30T18:15:00-05:00"
+  },
+  "tukeva-pori-finland-1969": {
+   "title": "Finnish Air Force UFO sighting, Pori (Apr 12, 1969)",
+   "type": "case",
+   "location": "Pori Finland 1969: Air Force Pilot Chases Seven Objects That Outran His Jet",
+   "published_at": "2026-12-31T07:45:00-05:00"
+  },
+  "miracle-of-calanda-spain-1640": {
+   "title": "Miracle of Calanda, Spain (Mar 29, 1640)",
+   "type": "case",
+   "location": "Calanda Spain 1640: Parents Find Their Son'S Lost Leg Restored While He Sleeps",
+   "published_at": "2026-12-31T08:45:00-05:00"
+  },
+  "stull-cemetery-kansas-1974": {
+   "title": "Stull Cemetery gateway to Hell legend (Nov 1974)",
+   "type": "case",
+   "location": "Stull, Douglas County, Kansas",
+   "published_at": "2026-12-31T09:45:00-05:00"
+  },
+  "old-montana-prison-deer-lodge-1871": {
+   "title": "Old Montana Prison hauntings, Deer Lodge, Montana (opened 1871)",
+   "type": "haunted",
+   "location": "Deer Lodge, Montana",
+   "published_at": "2026-12-31T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1787,6 +1811,7 @@
   "bulwagga": "bulwagga-bay-champ",
   "bunny": "bunny-man",
   "busco": "beast-of-busco",
+  "calanda": "miracle-of-calanda-spain-1640",
   "cameron": "cameron-parish-wood-ape",
   "campeche": "campeche-mexico-2004",
   "cardiff": "cardiff-giant",
@@ -1818,6 +1843,7 @@
   "crescent-eureka": "eureka-springs-ar-crescent-hotel",
   "crosswick": "crosswick-monster-ohio-1882",
   "danvers": "danvers-state-hospital-ma-1878",
+  "deerlodge": "old-montana-prison-deer-lodge-1871",
   "delphos": "delphos-ks-dry-ring",
   "demon-washington": "demon-cat-us-capitol-1860s",
   "demoncat": "demon-cat-us-capitol-1860s",
@@ -1966,6 +1992,7 @@
   "octagon": "franklin-ky-octagon-hall",
   "ohare": "ohare-airport-ufo",
   "oklahoma": "tinker-oklahoma-ufo-flap-1965",
+  "old-montana": "old-montana-prison-deer-lodge-1871",
   "old-talbott": "old-talbott-tavern-bardstown-ky-1779",
   "onondaga": "onondaga-pond-figure",
   "orly": "orly-airport-radar-ufo-1956",
@@ -1986,6 +2013,7 @@
   "point-pleasant": "point-pleasant-mothman",
   "pontefract": "pontefract-black-monk",
   "pontmain": "pontmain-our-lady-of-hope-1871",
+  "pori": "tukeva-pori-finland-1969",
   "port": "port-huron-f94-1952",
   "porthuron": "port-huron-f94-1952",
   "portland-oregon": "portland-or-nina-shanghai-tunnels",
@@ -2031,6 +2059,7 @@
   "stalbans": "st-albans-sanatorium-radford-va-1916",
   "stanley": "stanley-hotel-estes-park",
   "ste-genevieve": "ste-genevieve-lights",
+  "stull": "stull-cemetery-kansas-1974",
   "sturdivant": "sturdivant-hall-selma-alabama-1856",
   "sturgis": "sturgis-boulder-canyon",
   "sultan": "sultans-palace-new-orleans-la",
@@ -2045,6 +2074,7 @@
   "traverse": "traverse-city-state-hospital-michigan-1885",
   "travis": "travis-walton",
   "troy": "troy-oh-cornfield-bigfoot",
+  "tukeva": "tukeva-pori-finland-1969",
   "tuttle-2025": "tuttle-ok-canadian-river-bigfoot",
   "us95": "us95-nv-gray-figures",
   "valentich": "valentich-bass-strait-1978",
