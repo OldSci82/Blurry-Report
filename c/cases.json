@@ -1769,6 +1769,30 @@
    "type": "haunted",
    "location": "Deer Lodge, Montana",
    "published_at": "2026-12-31T18:15:00-05:00"
+  },
+  "wonsan-b29-korea-1952": {
+   "title": "Wonsan-Sunchon B-29 UFO incident (Jan 29, 1952)",
+   "type": "case",
+   "location": "Wonsan and Sunchon, North Korea",
+   "published_at": "2027-01-01T07:45:00-05:00"
+  },
+  "don-piper-huntsville-1989": {
+   "title": "Don Piper near-death experience (Jan 18, 1989)",
+   "type": "case",
+   "location": "Trinity River bridge near Huntsville, Texas",
+   "published_at": "2027-01-01T08:45:00-05:00"
+  },
+  "albatwitch-columbia-1920": {
+   "title": "Columbia Albatwitch legend (1920)",
+   "type": "case",
+   "location": "Columbia, Lancaster County, Pennsylvania",
+   "published_at": "2027-01-01T09:45:00-05:00"
+  },
+  "mizpah-hotel-tonopah-1908": {
+   "title": "Mizpah Hotel hauntings, Tonopah, Nevada (1908)",
+   "type": "haunted",
+   "location": "Tonopah, Nevada",
+   "published_at": "2027-01-01T18:15:00-05:00"
   }
  },
  "aliases": {
@@ -1776,6 +1800,7 @@
   "adams": "adams-house",
   "aguadilla": "aguadilla-pr-uap-2013",
   "alameda": "alameda-ca-the-hornets-crew",
+  "albatwitch": "albatwitch-columbia-1920",
   "alcatraz": "san-francisco-ca-alcatraz-cell-14d",
   "altamaha": "altamaha-ha",
   "american": "american-airlines-2292-new-mexico-2021",
@@ -1837,6 +1862,7 @@
   "chupacabra": "canovanas-chupacabra",
   "cody": "cedar-mountain-cody",
   "coeur": "coeur-dalene-rectangle",
+  "columbia": "albatwitch-columbia-1920",
   "commons": "traverse-city-state-hospital-michigan-1885",
   "conjuring": "burrillville-ri-conjuring-house",
   "coronado": "coronado-ca-hotel-del-kate-morgan",
@@ -1970,6 +1996,7 @@
   "meriden": "black-dog-meriden-connecticut-1898",
   "middletown": "dwayyo-middletown-maryland-1965",
   "minnesota": "minnesota-iceman",
+  "mizpah": "mizpah-hotel-tonopah-1908",
   "mobile": "wolf-woman-mobile-al-1971",
   "monroe-mothman": "monroe-county-mothman",
   "monte": "hotel-monte-vista-flagstaff-az-1927",
@@ -2008,6 +2035,7 @@
   "pfister": "pfister-hotel-milwaukee-1893",
   "phoenix-arizona": "phoenix-lights",
   "piney": "piney-woods-tx-figure-deer",
+  "piper": "don-piper-huntsville-1989",
   "pittock": "pittock-mansion-portland-or",
   "point-lookout": "point-lookout-lighthouse-md",
   "point-pleasant": "point-pleasant-mothman",
@@ -2096,6 +2124,7 @@
   "winchester": "winchester-mystery-house",
   "winsted": "winsted-wildman-1895",
   "wolfwoman": "wolf-woman-mobile-al-1971",
+  "wonsan": "wonsan-b29-korea-1952",
   "woodbooger": "woodbooger-norton-virginia-1892",
   "wrightsville": "wrightsville-beach-nc-orbs",
   "wurtsmith": "oscoda-mi-wurtsmith-tanker-chase",
