@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "articles": [
+    {
+      "id": "2027-01-01",
+      "title": "He Pulled Up to Avoid What He Couldn't See",
+      "date": "2027-01-01",
+      "display_date": "Jan 1, 2027",
+      "week": "Dec 28, 2026 to Jan 1, 2027",
+      "teaser": "This week spanned the last days of 2026 and the first morning of 2027, and most of the people telling the stories had been looking up. Radar operators, military pilots, and airline crews described objects that reversed, vanished, or kept pace with their aircraft, while investigators tried to fit what they reported into something ordinary.",
+      "cover": "../images/articles/2027-01-01.jpg",
+      "cover_alt": "An illustrative still from this week's Sioux City, Iowa package: two airline pilots seen from behind their cockpit, looking through the windshield at a dark, straight-winged craft with a small red light, with the full moon to the right.",
+      "article_url": "https://x.com/TheBlurryReport/status/2139367834262122941",
+      "share_url": "https://x.com/TheBlurryReport/status/2139368047752138963"
+    },
     {
       "id": "2026-12-25",
       "title": "They Locked On at 48,000 Feet",
